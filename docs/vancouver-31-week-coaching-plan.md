@@ -131,15 +131,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 9 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **314.45 Miles** (61 workout(s) verified)  
-> **Most Recent Session**: Friday, 2026-11-27 — **6.20 mi** • **Grade A+**  
-> **Up Next**: Saturday, 2026-11-28 — **14.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 9 Active (Day 6 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **328.55 Miles** (62 workout(s) verified)  
+> **Most Recent Session**: Saturday, 2026-11-28 — **14.10 mi** • **Grade A+**  
+> **Up Next**: Sunday, 2026-11-29 — **5.0 mi Recovery** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-11-28** | Sat | Week 9: Long Run | 14.0 mi | **14.10 mi** | 8:56 / mi | **8:52 / mi** | 130 / 147.0 bpm | 176.7 spm | +512 ft | 130 bpm HR; 1 strides down to N/A; +512ft climb. | **A+** |
 | **2026-11-27** | Fri | Week 9: Easy Pre-Long Run Shakeout | 6.0 mi | **6.20 mi** | 9:46 / mi | **9:24 / mi** | 127 / 143.0 bpm | 172.3 spm | +505 ft | 127 bpm HR; 1 strides down to N/A; +505ft climb. | **A+** |
 | **2026-11-26** | Thu | Week 9: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 83 / 125.0 bpm | N/A | 0 ft | Upper body & core (15:44): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 125.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-11-25** | Wed | Week 9: Steady Aerobic (Maui Travel Home) | 7.0 mi | **7.08 mi** | 8:44 / mi | **8:44 / mi** | 137 / 149 bpm | 174.7 spm | +180 ft | 137 bpm HR; 0 strides down to N/A; +180ft climb. | **A+** |
