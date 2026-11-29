@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T09:49:14.837325",
-    "total_historical_runs": 430,
-    "dataset_date_range": "2025-03-02 to 2026-11-28",
+    "generated_at": "2026-11-29T07:59:29.747824",
+    "total_historical_runs": 431,
+    "dataset_date_range": "2025-03-02 to 2026-11-29",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5890,17 +5890,17 @@
     },
     {
       "month": "2026-11",
-      "total_miles": 138.8,
-      "run_count": 17,
+      "total_miles": 143.7,
+      "run_count": 18,
       "longest_mile": 14.1,
-      "total_elevation_ft": 7276.0,
+      "total_elevation_ft": 7531.0,
       "avg_ft_per_mile": 52.4,
-      "avg_pace_min_mile": 9.14,
-      "avg_gap_pace_min_mile": 8.83,
+      "avg_pace_min_mile": 9.16,
+      "avg_gap_pace_min_mile": 8.85,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_ef": 1.25,
-      "avg_gap_ef": 1.293
+      "avg_ef": 1.245,
+      "avg_gap_ef": 1.288
     }
   ],
   "benchmark_performances": [
@@ -7276,18 +7276,18 @@
     },
     {
       "date": "2026-11-23",
-      "run_count": 4,
-      "total_miles": 35.4,
-      "total_elevation_ft": 1856.0,
+      "run_count": 5,
+      "total_miles": 40.3,
+      "total_elevation_ft": 2111.0,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_pace": 9.16,
-      "avg_gap_pace": 8.86,
-      "avg_ef": 1.257,
-      "avg_gap_ef": 1.3,
-      "vdot": 32.0,
+      "avg_pace": 9.29,
+      "avg_gap_pace": 8.98,
+      "avg_ef": 1.24,
+      "avg_gap_ef": 1.282,
+      "vdot": 31.4,
       "decoupling_pct": null,
-      "rolling_4w_mpw": 33.5
+      "rolling_4w_mpw": 34.7
     }
   ],
   "daily_time_series": [
@@ -13740,27 +13740,24 @@
       "gap_ef": 1.33,
       "vdot": 33.0,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-11-29",
+      "run_id": "25237354911_ACTIVITY",
+      "distance_miles": 4.86,
+      "duration_seconds": 2861.0,
+      "pace_min_mile": 9.8,
+      "gap_pace_min_mile": 9.5,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 255.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.173,
+      "gap_ef": 1.21,
+      "vdot": 29.3,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24561522216_ACTIVITY",
-      "date": "2026-10-01",
-      "start_time": "2026-10-01T00:40:00Z",
-      "distance_meters": 11274.2,
-      "distance_miles": 7.01,
-      "duration_seconds": 3507.6,
-      "pace_min_mile": 8.34,
-      "elevation_gain_ft": 367.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 8.04,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.378,
-      "gap_ef": 1.43,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24584294962_ACTIVITY",
       "date": "2026-10-03",
@@ -14462,9 +14459,92 @@
       "ef": 1.285,
       "gap_ef": 1.33,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25237354911_ACTIVITY",
+      "date": "2026-11-29",
+      "start_time": "2026-11-29T15:04:24Z",
+      "distance_meters": 7828.1,
+      "distance_miles": 4.86,
+      "duration_seconds": 2861.0,
+      "pace_min_mile": 9.8,
+      "elevation_gain_ft": 255.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 9.5,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.173,
+      "gap_ef": 1.21,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-11-29_25237354911",
+      "activity_id": 25237354911,
+      "date": "2026-11-29",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 9,
+      "day_of_week": "Sun",
+      "day_full": "Sunday",
+      "prescribed": {
+        "miles": 5.0,
+        "workout": "Recovery",
+        "target_pace": "9:15 \u2013 9:45 / mi continuous",
+        "target_hr": "Zone 1 (< 135 bpm ceiling, avg ~128\u2013130 bpm)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 4.86,
+        "duration_formatted": "47:34",
+        "duration_seconds": 2854.3,
+        "pace_raw": "9:46 / mi",
+        "pace_gap": "9:33 / mi",
+        "avg_hr": 126.0,
+        "max_hr": 146.0,
+        "avg_cadence": 172.2,
+        "max_cadence": 190.0,
+        "elevation_gain_ft": 295.3,
+        "elevation_loss_ft": 295.3,
+        "aerobic_te": 3.0,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 262.3,
+        "strides_gct_ms": 262.3,
+        "vertical_ratio_pct": 8.78,
+        "strides_vr_pct": 8.78,
+        "avg_power_w": 297.0,
+        "max_power_w": 417.0
+      },
+      "scorecard": {
+        "grade": "A+",
+        "distance_adherence_pct": 97.3,
+        "pace_adherence": "Raw 9:46 / mi | Grade-Adjusted 9:33 / mi",
+        "hr_compliance": "Avg HR 126 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 9 Sunday: 4.86 miles at 9:46 / mi (GAP: 9:33 / mi) with an average heart rate of 126 bpm (Grade: A+).",
+      "key_takeaways": [
+        "Adherence: Completed 4.86 mi vs 5.0 mi prescribed (97.3% volume precision).",
+        "Metabolic Control: Averaged 126 bpm heart rate (workout ceiling: 138 bpm).",
+        "Topography Management: Handled +295 ft of climb with appropriate effort modulation.",
+        "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+      ],
+      "intervals_breakdown": null,
+      "next_workout": {
+        "day": "Monday",
+        "date": "2026-11-30",
+        "miles": 0,
+        "workout": "Rest from Running \u2022 \ud83e\uddd8 Core & Pelvic Hip Stability",
+        "target_pace": "Rest / Gym",
+        "target_hr": "Rest / Gym (< 130 bpm ceiling)",
+        "purpose": "Targeted neuromuscular recruitment and eccentric resilience without running impact.",
+        "description": "Non-running day: Hip stability, glute activation, and rotational core. Strengthens adductors and gluteus medius to stabilize pelvis and protect IT bands during high marathon mileage with zero heavy leg soreness.",
+        "lifting_rule": "\ud83e\uddd8 Core & Pelvic Hip Stability (No Running)"
+      }
+    },
     {
       "evaluation_id": "2026-11-28_25227747790",
       "activity_id": 25227747790,

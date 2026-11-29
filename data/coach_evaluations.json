@@ -1,5 +1,70 @@
 [
   {
+    "evaluation_id": "2026-11-29_25237354911",
+    "activity_id": 25237354911,
+    "date": "2026-11-29",
+    "activity_name": "Seattle Running",
+    "race_plan": "vancouver",
+    "week_num": 9,
+    "day_of_week": "Sun",
+    "day_full": "Sunday",
+    "prescribed": {
+      "miles": 5.0,
+      "workout": "Recovery",
+      "target_pace": "9:15 \u2013 9:45 / mi continuous",
+      "target_hr": "Zone 1 (< 135 bpm ceiling, avg ~128\u2013130 bpm)",
+      "lifting": "None (Running Only)"
+    },
+    "actual": {
+      "miles": 4.86,
+      "duration_formatted": "47:34",
+      "duration_seconds": 2854.3,
+      "pace_raw": "9:46 / mi",
+      "pace_gap": "9:33 / mi",
+      "avg_hr": 126.0,
+      "max_hr": 146.0,
+      "avg_cadence": 172.2,
+      "max_cadence": 190.0,
+      "elevation_gain_ft": 295.3,
+      "elevation_loss_ft": 295.3,
+      "aerobic_te": 3.0,
+      "anaerobic_te": 0.0,
+      "ground_contact_time_ms": 262.3,
+      "strides_gct_ms": 262.3,
+      "vertical_ratio_pct": 8.78,
+      "strides_vr_pct": 8.78,
+      "avg_power_w": 297.0,
+      "max_power_w": 417.0
+    },
+    "scorecard": {
+      "grade": "A+",
+      "distance_adherence_pct": 97.3,
+      "pace_adherence": "Raw 9:46 / mi | Grade-Adjusted 9:33 / mi",
+      "hr_compliance": "Avg HR 126 bpm (Zone 2 compliant)",
+      "strides_count": 1,
+      "strides_peak_pace": "N/A"
+    },
+    "executive_summary": "Evaluation for Week 9 Sunday: 4.86 miles at 9:46 / mi (GAP: 9:33 / mi) with an average heart rate of 126 bpm (Grade: A+).",
+    "key_takeaways": [
+      "Adherence: Completed 4.86 mi vs 5.0 mi prescribed (97.3% volume precision).",
+      "Metabolic Control: Averaged 126 bpm heart rate (workout ceiling: 138 bpm).",
+      "Topography Management: Handled +295 ft of climb with appropriate effort modulation.",
+      "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+    ],
+    "intervals_breakdown": null,
+    "next_workout": {
+      "day": "Monday",
+      "date": "2026-11-30",
+      "miles": 0,
+      "workout": "Rest from Running \u2022 \ud83e\uddd8 Core & Pelvic Hip Stability",
+      "target_pace": "Rest / Gym",
+      "target_hr": "Rest / Gym (< 130 bpm ceiling)",
+      "purpose": "Targeted neuromuscular recruitment and eccentric resilience without running impact.",
+      "description": "Non-running day: Hip stability, glute activation, and rotational core. Strengthens adductors and gluteus medius to stabilize pelvis and protect IT bands during high marathon mileage with zero heavy leg soreness.",
+      "lifting_rule": "\ud83e\uddd8 Core & Pelvic Hip Stability (No Running)"
+    }
+  },
+  {
     "evaluation_id": "2026-11-28_25227747790",
     "activity_id": 25227747790,
     "date": "2026-11-28",
