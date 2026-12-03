@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01T19:52:36.319632",
-    "total_historical_runs": 432,
-    "dataset_date_range": "2025-03-02 to 2026-12-02",
+    "generated_at": "2026-12-02T20:49:22.320570",
+    "total_historical_runs": 433,
+    "dataset_date_range": "2025-03-02 to 2026-12-03",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5904,17 +5904,17 @@
     },
     {
       "month": "2026-12",
-      "total_miles": 8.4,
-      "run_count": 1,
-      "longest_mile": 8.4,
-      "total_elevation_ft": 440.0,
+      "total_miles": 18.1,
+      "run_count": 2,
+      "longest_mile": 9.7,
+      "total_elevation_ft": 950.0,
       "avg_ft_per_mile": 52.3,
-      "avg_pace_min_mile": 8.65,
-      "avg_gap_pace_min_mile": 8.34,
+      "avg_pace_min_mile": 8.8,
+      "avg_gap_pace_min_mile": 8.5,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_ef": 1.329,
-      "avg_gap_ef": 1.378
+      "avg_ef": 1.307,
+      "avg_gap_ef": 1.354
     }
   ],
   "benchmark_performances": [
@@ -7305,18 +7305,18 @@
     },
     {
       "date": "2026-11-30",
-      "run_count": 1,
-      "total_miles": 8.4,
-      "total_elevation_ft": 440.0,
+      "run_count": 2,
+      "total_miles": 18.1,
+      "total_elevation_ft": 950.0,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_pace": 8.65,
-      "avg_gap_pace": 8.34,
-      "avg_ef": 1.329,
-      "avg_gap_ef": 1.378,
-      "vdot": 34.4,
+      "avg_pace": 8.79,
+      "avg_gap_pace": 8.49,
+      "avg_ef": 1.307,
+      "avg_gap_ef": 1.354,
+      "vdot": 33.7,
       "decoupling_pct": null,
-      "rolling_4w_mpw": 27.3
+      "rolling_4w_mpw": 29.8
     }
   ],
   "daily_time_series": [
@@ -13799,27 +13799,24 @@
       "gap_ef": 1.378,
       "vdot": 34.4,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-12-03",
+      "run_id": "25274699681_ACTIVITY",
+      "distance_miles": 9.74,
+      "duration_seconds": 5225.1,
+      "pace_min_mile": 8.94,
+      "gap_pace_min_mile": 8.64,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 510.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.285,
+      "gap_ef": 1.331,
+      "vdot": 33.0,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24592426403_ACTIVITY",
-      "date": "2026-10-03",
-      "start_time": "2026-10-03T14:10:59Z",
-      "distance_meters": 15093.6,
-      "distance_miles": 9.38,
-      "duration_seconds": 4996.9,
-      "pace_min_mile": 8.88,
-      "elevation_gain_ft": 491.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 8.57,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.295,
-      "gap_ef": 1.341,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24604813666_ACTIVITY",
       "date": "2026-10-04",
@@ -14521,9 +14518,92 @@
       "ef": 1.329,
       "gap_ef": 1.378,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25274699681_ACTIVITY",
+      "date": "2026-12-03",
+      "start_time": "2026-12-03T01:22:02Z",
+      "distance_meters": 15669.4,
+      "distance_miles": 9.74,
+      "duration_seconds": 5225.1,
+      "pace_min_mile": 8.94,
+      "elevation_gain_ft": 510.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 8.64,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.285,
+      "gap_ef": 1.331,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-12-02_25274699681",
+      "activity_id": 25274699681,
+      "date": "2026-12-02",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 10,
+      "day_of_week": "Wed",
+      "day_full": "Wednesday",
+      "prescribed": {
+        "miles": 10.0,
+        "workout": "Aerobic Base",
+        "target_pace": "8:30 \u2013 8:55 / mi continuous",
+        "target_hr": "Zone 2 Aerobic Base (136 \u2013 145 bpm strict ceiling)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 9.74,
+        "duration_formatted": "86:57",
+        "duration_seconds": 5217.6,
+        "pace_raw": "8:55 / mi",
+        "pace_gap": "8:51 / mi",
+        "avg_hr": 142.0,
+        "max_hr": 151.0,
+        "avg_cadence": 173.4,
+        "max_cadence": 193.0,
+        "elevation_gain_ft": 426.5,
+        "elevation_loss_ft": 423.2,
+        "aerobic_te": 4.300000190734863,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 255.2,
+        "strides_gct_ms": 255.2,
+        "vertical_ratio_pct": 8.38,
+        "strides_vr_pct": 8.38,
+        "avg_power_w": 323.0,
+        "max_power_w": 474.0
+      },
+      "scorecard": {
+        "grade": "A+",
+        "distance_adherence_pct": 97.4,
+        "pace_adherence": "Raw 8:55 / mi | Grade-Adjusted 8:51 / mi",
+        "hr_compliance": "Avg HR 142 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 10 Wednesday: 9.74 miles at 8:55 / mi (GAP: 8:51 / mi) with an average heart rate of 142 bpm (Grade: A+).",
+      "key_takeaways": [
+        "Adherence: Completed 9.74 mi vs 10.0 mi prescribed (97.4% volume precision).",
+        "Metabolic Control: Averaged 142 bpm heart rate (workout ceiling: 145 bpm).",
+        "Topography Management: Handled +427 ft of climb with appropriate effort modulation.",
+        "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+      ],
+      "intervals_breakdown": null,
+      "next_workout": {
+        "day": "Thursday",
+        "date": "2026-12-03",
+        "miles": 0,
+        "workout": "Rest from Running \u2022 Upper Body & Core Strength",
+        "target_pace": "Rest / Strength",
+        "target_hr": "Rest / Gym (< 130 bpm)",
+        "purpose": "Upper body muscular endurance and core stability without leg fatigue.",
+        "description": "Non-running day: Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading ensures legs stay 100% fresh for Friday shakeout and Saturday long run anchor. Zero running.",
+        "lifting_rule": "Upper Body & Core Strength (No Running)"
+      }
+    },
     {
       "evaluation_id": "2026-12-01_25263467803",
       "activity_id": 25263467803,
