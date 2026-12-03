@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T20:49:22.320570",
+    "generated_at": "2026-12-02T21:00:59.530294",
     "total_historical_runs": 433,
     "dataset_date_range": "2025-03-02 to 2026-12-03",
     "current_date": "2026-09-27",
@@ -14560,7 +14560,7 @@
         "duration_formatted": "86:57",
         "duration_seconds": 5217.6,
         "pace_raw": "8:55 / mi",
-        "pace_gap": "8:51 / mi",
+        "pace_gap": "8:48 / mi",
         "avg_hr": 142.0,
         "max_hr": 151.0,
         "avg_cadence": 173.4,
@@ -14579,12 +14579,12 @@
       "scorecard": {
         "grade": "A+",
         "distance_adherence_pct": 97.4,
-        "pace_adherence": "Raw 8:55 / mi | Grade-Adjusted 8:51 / mi",
+        "pace_adherence": "Raw 8:55 / mi | Grade-Adjusted 8:48 / mi",
         "hr_compliance": "Avg HR 142 bpm (Zone 2 compliant)",
         "strides_count": 1,
         "strides_peak_pace": "N/A"
       },
-      "executive_summary": "Evaluation for Week 10 Wednesday: 9.74 miles at 8:55 / mi (GAP: 8:51 / mi) with an average heart rate of 142 bpm (Grade: A+).",
+      "executive_summary": "Evaluation for Week 10 Wednesday: 9.74 miles at 8:55 / mi (GAP: 8:48 / mi) with an average heart rate of 142 bpm (Grade: A+).",
       "key_takeaways": [
         "Adherence: Completed 9.74 mi vs 10.0 mi prescribed (97.4% volume precision).",
         "Metabolic Control: Averaged 142 bpm heart rate (workout ceiling: 145 bpm).",

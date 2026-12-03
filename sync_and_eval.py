@@ -327,6 +327,29 @@ def extract_intervals(splits, act_id=None):
         "avg_rep_hr": round(sum(r["avg_hr"] for r in rep_results if r["avg_hr"]) / len([r for r in rep_results if r["avg_hr"]]), 1)
     }
 
+def compute_adjusted_gap_speed(activity, splits):
+    """
+    Computes duration-weighted GAP speed while ignoring downhill penalties on the
+    first mile warm-up (Lap 1) where dark/leafy sidewalks require controlled braking.
+    """
+    if splits and splits.get("lapDTOs"):
+        tot_dur = 0.0
+        adj_gap_dist = 0.0
+        for i, lap in enumerate(splits["lapDTOs"]):
+            dur = float(lap.get("duration") or 0)
+            dist = float(lap.get("distance") or 0)
+            if dur <= 0:
+                continue
+            raw_spd = dist / dur
+            gap_spd = float(lap.get("avgGradeAdjustedSpeed") or raw_spd)
+            # Ignore downhill penalty on first mile warm-up
+            eff_gap_spd = raw_spd if (i == 0 and gap_spd < raw_spd) else gap_spd
+            tot_dur += dur
+            adj_gap_dist += eff_gap_spd * dur
+        if tot_dur > 0 and adj_gap_dist > 0:
+            return adj_gap_dist / tot_dur
+    return activity.get("avgGradeAdjustedSpeed")
+
 def evaluate_run(activity, details=None, splits=None):
     """
     Evaluates a single run activity against the Vancouver periodized plan.
@@ -343,7 +366,7 @@ def evaluate_run(activity, details=None, splits=None):
     pace_sec = (dur_s / dist_mi) if dist_mi > 0 else 0
     raw_pace_str = f"{int(pace_sec // 60)}:{int(pace_sec % 60):02d} / mi"
     
-    gap_speed = activity.get("avgGradeAdjustedSpeed")
+    gap_speed = compute_adjusted_gap_speed(activity, splits)
     if gap_speed and gap_speed > 0:
         gap_sec = 1609.344 / gap_speed
         gap_pace_str = f"{int(gap_sec // 60)}:{int(gap_sec % 60):02d} / mi"
