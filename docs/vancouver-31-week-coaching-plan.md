@@ -131,15 +131,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 10 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **357.82 Miles** (68 workout(s) verified)  
-> **Most Recent Session**: Friday, 2026-12-04 — **6.26 mi** • **Grade A+**  
-> **Up Next**: Saturday, 2026-12-05 — **16.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 10 Active (Day 6 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **373.19 Miles** (69 workout(s) verified)  
+> **Most Recent Session**: Saturday, 2026-12-05 — **15.37 mi** • **Grade A+**  
+> **Up Next**: Sunday, 2026-12-06 — **5.0 mi Recovery** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-05** | Sat | Week 10: Long Run | 16.0 mi | **15.37 mi** | 8:43 / mi | **8:39 / mi** | 141 / 155.0 bpm | 176.9 spm | +525 ft | 141 bpm HR; 1 strides down to N/A; +525ft climb. | **A+** |
 | **2026-12-04** | Fri | Week 10: Easy Pre-Long Run Shakeout | 6.0 mi | **6.26 mi** | 9:44 / mi | **9:30 / mi** | 127 / 142.0 bpm | 169.6 spm | +285 ft | 127 bpm HR; 1 strides down to N/A; +285ft climb. | **A+** |
 | **2026-12-03** | Thu | Week 10: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 82 / 117.0 bpm | N/A | 0 ft | Upper body & core (15:11): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 117.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-02** | Wed | Week 10: Aerobic Base | 10.0 mi | **9.74 mi** | 8:55 / mi | **8:48 / mi** | 142 / 151.0 bpm | 173.4 spm | +426 ft | 142 bpm HR; 1 strides down to N/A; +426ft climb. | **A+** |
