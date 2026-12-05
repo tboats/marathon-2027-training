@@ -131,15 +131,17 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 10 Active (Day 3 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **351.56 Miles** (66 workout(s) verified)  
-> **Most Recent Session**: Wednesday, 2026-12-02 — **9.74 mi** • **Grade A+**  
-> **Up Next**: Thursday, 2026-12-03 — **0 mi Rest from Running • Upper Body & Core Strength** (Upper Body & Core Strength (No Running))
+> **Current Campaign Status**: **Week 10 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **357.82 Miles** (68 workout(s) verified)  
+> **Most Recent Session**: Friday, 2026-12-04 — **6.26 mi** • **Grade A+**  
+> **Up Next**: Saturday, 2026-12-05 — **16.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-04** | Fri | Week 10: Easy Pre-Long Run Shakeout | 6.0 mi | **6.26 mi** | 9:44 / mi | **9:30 / mi** | 127 / 142.0 bpm | 169.6 spm | +285 ft | 127 bpm HR; 1 strides down to N/A; +285ft climb. | **A+** |
+| **2026-12-03** | Thu | Week 10: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 82 / 117.0 bpm | N/A | 0 ft | Upper body & core (15:11): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 117.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-02** | Wed | Week 10: Aerobic Base | 10.0 mi | **9.74 mi** | 8:55 / mi | **8:48 / mi** | 142 / 151.0 bpm | 173.4 spm | +426 ft | 142 bpm HR; 1 strides down to N/A; +426ft climb. | **A+** |
 | **2026-12-01** | Tue | Week 10: Cruise Intervals | 9.0 mi | **8.41 mi** | 8:38 / mi | **8:30 / mi** | 149 / 170.0 bpm | 176.5 spm | +344 ft | 149 bpm HR; 1 strides down to N/A; +344ft climb. | **A+** |
 | **2026-11-30** | Mon | Week 10: Rest from Running • 🧘 Core & Pelvic Hip Stability | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 76 / 132.0 bpm | N/A | 0 ft | Heavy legs (11:34): Bulgarian split squats, step ups, RDLs, calf raises. Max HR 132.0 bpm (<130 bpm cap). Zero running. | **A+** |
@@ -823,7 +825,11 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 - **Wednesday (10.0 mi • Aerobic Base)**:
   - *Strategic Purpose*: Mitochondrial density, capillary bed expansion, and fatigue resistance.
   - *Running Prescription*: Midweek double-digit aerobic anchor: 10mi (aerobic base). Crucial stamina builder for Vancouver's undulating profile.
-- **Thursday (0 mi • Rest from Running • 🧘 Core & Pelvic Hip Stability)**:
+- **Thursday (0 mi • Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength)** — ✅ **COMPLETED (Grade A+)**:
+  - *Actual Execution (2026-12-03)*: **15:11** dedicated heavy leg strength routine (13 sets, 136 reps).
+  - *Exercises Executed*: Bulgarian split squats, step ups, Romanian deadlifts (RDLs), and heavy calf raises.
+  - *Heart Rate & Zero-Double-Days Adherence*: Avg HR **82.0 bpm** (Peak **117.0 bpm**, cleanly respecting the <130 bpm strength ceiling). Zero running logged.
+  - *Training Stimulus*: Aerobic TE **0.4** | Anaerobic TE **0.0** (pure neuromuscular stimulus with zero aerobic depletion).
   - *Strategic Purpose*: Targeted neuromuscular recruitment and eccentric resilience without running impact.
   - *Running Prescription*: Non-running day: Hip stability, glute activation, and rotational core. Strengthens adductors and gluteus medius to stabilize pelvis and protect IT bands during high marathon mileage without heavy leg fatigue.
   - *Strength Prescription*: Copenhagen Adductor Planks (3x20s/side), Side Planks with Leg Lift (3x30s), Single-Leg RDLs (light dumbbell, 3x8/leg), Banded Glute Bridges (3x12). Zero heavy eccentric leg loading.
