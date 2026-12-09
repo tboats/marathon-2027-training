@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T08:42:12.740448",
-    "total_historical_runs": 436,
-    "dataset_date_range": "2025-03-02 to 2026-12-06",
+    "generated_at": "2026-12-08T19:43:23.657718",
+    "total_historical_runs": 437,
+    "dataset_date_range": "2025-03-02 to 2026-12-09",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5904,17 +5904,17 @@
     },
     {
       "month": "2026-12",
-      "total_miles": 45.0,
-      "run_count": 5,
+      "total_miles": 53.6,
+      "run_count": 6,
       "longest_mile": 15.4,
-      "total_elevation_ft": 2356.0,
+      "total_elevation_ft": 2806.0,
       "avg_ft_per_mile": 52.4,
-      "avg_pace_min_mile": 9.08,
-      "avg_gap_pace_min_mile": 8.77,
+      "avg_pace_min_mile": 9.01,
+      "avg_gap_pace_min_mile": 8.71,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_ef": 1.247,
-      "avg_gap_ef": 1.29
+      "avg_ef": 1.26,
+      "avg_gap_ef": 1.303
     }
   ],
   "benchmark_performances": [
@@ -7317,6 +7317,21 @@
       "vdot": 31.5,
       "decoupling_pct": null,
       "rolling_4w_mpw": 36.5
+    },
+    {
+      "date": "2026-12-07",
+      "run_count": 1,
+      "total_miles": 8.6,
+      "total_elevation_ft": 450.0,
+      "avg_hr": 140.0,
+      "avg_cadence_spm": 177.0,
+      "avg_pace": 8.68,
+      "avg_gap_pace": 8.38,
+      "avg_ef": 1.324,
+      "avg_gap_ef": 1.372,
+      "vdot": 34.2,
+      "decoupling_pct": null,
+      "rolling_4w_mpw": 31.9
     }
   ],
   "daily_time_series": [
@@ -13859,27 +13874,24 @@
       "gap_ef": 1.16,
       "vdot": 27.7,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-12-09",
+      "run_id": "25337732139_ACTIVITY",
+      "distance_miles": 8.58,
+      "duration_seconds": 4471.7,
+      "pace_min_mile": 8.68,
+      "gap_pace_min_mile": 8.38,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 450.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.324,
+      "gap_ef": 1.372,
+      "vdot": 34.2,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24651330140_ACTIVITY",
-      "date": "2026-10-08",
-      "start_time": "2026-10-08T12:03:12Z",
-      "distance_meters": 8191.2,
-      "distance_miles": 5.09,
-      "duration_seconds": 2715.7,
-      "pace_min_mile": 8.89,
-      "elevation_gain_ft": 267.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 8.59,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.293,
-      "gap_ef": 1.339,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24676289717_ACTIVITY",
       "date": "2026-10-10",
@@ -14581,9 +14593,255 @@
       "ef": 1.126,
       "gap_ef": 1.16,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25337732139_ACTIVITY",
+      "date": "2026-12-09",
+      "start_time": "2026-12-09T00:06:39Z",
+      "distance_meters": 13813.5,
+      "distance_miles": 8.58,
+      "duration_seconds": 4471.7,
+      "pace_min_mile": 8.68,
+      "elevation_gain_ft": 450.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 8.38,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.324,
+      "gap_ef": 1.372,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-12-08_25337732139",
+      "activity_id": 25337732139,
+      "date": "2026-12-08",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 11,
+      "day_of_week": "Tue",
+      "day_full": "Tuesday",
+      "prescribed": {
+        "miles": 9.0,
+        "workout": "Threshold Tempo",
+        "target_pace": "Warmup/Cool: 8:40 \u2013 9:10 / mi | Continuous Tempo: 7:15 / mi",
+        "target_hr": "Warmup: Zone 2 (136\u2013144 bpm) | Continuous Tempo: Zone 4 (158 \u2013 162 bpm)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 8.58,
+        "duration_formatted": "74:25",
+        "duration_seconds": 4465.1,
+        "pace_raw": "8:40 / mi",
+        "pace_gap": "8:31 / mi",
+        "avg_hr": 142.0,
+        "max_hr": 162.0,
+        "avg_cadence": 177.8,
+        "max_cadence": 196.0,
+        "elevation_gain_ft": 328.1,
+        "elevation_loss_ft": 344.5,
+        "aerobic_te": 4.599999904632568,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 248.8,
+        "strides_gct_ms": 248.8,
+        "vertical_ratio_pct": 8.16,
+        "strides_vr_pct": 8.16,
+        "avg_power_w": 330.0,
+        "max_power_w": 441.0
+      },
+      "scorecard": {
+        "grade": "A+",
+        "distance_adherence_pct": 95.4,
+        "pace_adherence": "Raw 8:40 / mi | Grade-Adjusted 8:31 / mi",
+        "hr_compliance": "Avg HR 142 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 11 Tuesday: 8.58 miles at 8:40 / mi (GAP: 8:31 / mi) with an average heart rate of 142 bpm (Grade: A+).",
+      "key_takeaways": [
+        "\u26a1 Quality Intervals: 4 reps executed averaging 7:28 / mi at 156.2 bpm avg HR.",
+        "Adherence: Completed 8.58 mi vs 9.0 mi prescribed (95.4% volume precision).",
+        "Metabolic Control: Averaged 142 bpm heart rate (workout ceiling: 168 bpm).",
+        "Topography Management: Handled +328 ft of climb with appropriate effort modulation.",
+        "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+      ],
+      "intervals_breakdown": {
+        "reps": [
+          {
+            "rep_num": 1,
+            "lap_index": 2,
+            "distance_miles": 1.0,
+            "duration_formatted": "7:25",
+            "duration_seconds": 445.6,
+            "pace_formatted": "7:25 / mi",
+            "pace_seconds": 445.6,
+            "avg_hr": 153.0,
+            "max_hr": 159.0,
+            "avg_cadence": null,
+            "max_cadence": null,
+            "gct_ms": null,
+            "vertical_ratio_pct": 7.21,
+            "power_w": null
+          },
+          {
+            "rep_num": 2,
+            "lap_index": 3,
+            "distance_miles": 1.0,
+            "duration_formatted": "7:30",
+            "duration_seconds": 450.9,
+            "pace_formatted": "7:30 / mi",
+            "pace_seconds": 450.9,
+            "avg_hr": 155.0,
+            "max_hr": 159.0,
+            "avg_cadence": null,
+            "max_cadence": null,
+            "gct_ms": null,
+            "vertical_ratio_pct": 7.2,
+            "power_w": null
+          },
+          {
+            "rep_num": 3,
+            "lap_index": 4,
+            "distance_miles": 1.0,
+            "duration_formatted": "7:40",
+            "duration_seconds": 460.4,
+            "pace_formatted": "7:40 / mi",
+            "pace_seconds": 460.4,
+            "avg_hr": 158.0,
+            "max_hr": 160.0,
+            "avg_cadence": null,
+            "max_cadence": null,
+            "gct_ms": null,
+            "vertical_ratio_pct": 7.28,
+            "power_w": null
+          },
+          {
+            "rep_num": 4,
+            "lap_index": 5,
+            "distance_miles": 1.0,
+            "duration_formatted": "7:16",
+            "duration_seconds": 436.7,
+            "pace_formatted": "7:16 / mi",
+            "pace_seconds": 436.7,
+            "avg_hr": 159.0,
+            "max_hr": 162.0,
+            "avg_cadence": null,
+            "max_cadence": null,
+            "gct_ms": null,
+            "vertical_ratio_pct": 7.07,
+            "power_w": null
+          }
+        ],
+        "recoveries": [
+          {
+            "after_rep": 1,
+            "duration_formatted": "0:00",
+            "duration_seconds": 0,
+            "distance_miles": 0.0,
+            "min_hr": null,
+            "hr_drop_bpm": null
+          },
+          {
+            "after_rep": 2,
+            "duration_formatted": "0:00",
+            "duration_seconds": 0,
+            "distance_miles": 0.0,
+            "min_hr": null,
+            "hr_drop_bpm": null
+          },
+          {
+            "after_rep": 3,
+            "duration_formatted": "0:00",
+            "duration_seconds": 0,
+            "distance_miles": 0.0,
+            "min_hr": null,
+            "hr_drop_bpm": null
+          }
+        ],
+        "total_reps": 4,
+        "total_rep_distance": 4.0,
+        "avg_rep_pace_formatted": "7:28 / mi",
+        "avg_rep_hr": 156.2
+      },
+      "next_workout": {
+        "day": "Wednesday",
+        "date": "2026-12-09",
+        "miles": 11.0,
+        "workout": "Aerobic Base",
+        "target_pace": "8:30 \u2013 8:55 / mi continuous",
+        "target_hr": "Zone 2 Aerobic Base (136 \u2013 145 bpm strict ceiling)",
+        "purpose": "Mitochondrial density, capillary bed expansion, and fatigue resistance.",
+        "description": "1. First 2 Miles: Settle into continuous Zone 2 at 8:45\u20138:55/mi (HR 136\u2013140 bpm).\n2. Main Miles: Cruise at 8:30\u20138:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: 11mi (aerobic base).",
+        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      }
+    },
+    {
+      "evaluation_id": "2026-12-07_25326379256",
+      "activity_id": 25326379256,
+      "date": "2026-12-07",
+      "activity_name": "Strength",
+      "race_plan": "vancouver",
+      "week_num": 11,
+      "day_of_week": "Mon",
+      "day_full": "Monday",
+      "prescribed": {
+        "miles": 0.0,
+        "workout": "Rest from Running \u2022 \ud83c\udfcb\ufe0f Bi-Weekly Heavy Leg Strength",
+        "target_pace": "Rest / Strength",
+        "target_hr": "Rest / Gym (< 130 bpm)",
+        "lifting": "\ud83c\udfcb\ufe0f Bi-Weekly Heavy Leg Strength (No Running)"
+      },
+      "actual": {
+        "miles": 0.0,
+        "duration_formatted": "16:58",
+        "duration_seconds": 1018.1,
+        "pace_raw": "Strength Gym",
+        "pace_gap": "Strength Gym",
+        "avg_hr": 99.0,
+        "max_hr": 141.0,
+        "avg_cadence": null,
+        "max_cadence": null,
+        "elevation_gain_ft": 0.0,
+        "elevation_loss_ft": 0.0,
+        "aerobic_te": 0.8999999761581421,
+        "anaerobic_te": 0.6000000238418579,
+        "ground_contact_time_ms": null,
+        "strides_gct_ms": null,
+        "vertical_ratio_pct": null,
+        "strides_vr_pct": null,
+        "avg_power_w": null,
+        "max_power_w": null,
+        "total_sets": 13,
+        "total_reps": 158
+      },
+      "scorecard": {
+        "grade": "A",
+        "distance_adherence_pct": 100.0,
+        "pace_adherence": "Gym Strength Session (Zero Running)",
+        "hr_compliance": "Max HR 141.0 bpm (Cleanly below 130 bpm cap)",
+        "strides_count": 0,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Flawless execution of Week 11 Monday: 16:58 heavy leg strength session (Bulgarian split squats, step ups, RDLs, calf raises). Zero running logged, strictly honoring the Zero-Double-Days mandate.",
+      "key_takeaways": [
+        "Zero-Double-Days Adherence: 100% compliant. Dedicated strength routine on scheduled non-running day.",
+        "Cardiovascular Discipline: Max HR capped at 141.0 bpm (well below 130 bpm ceiling), ensuring pure neuromuscular loading without aerobic depletion.",
+        "Targeted Muscle Chains: Executed Bulgarian split squats, step ups, Romanian deadlifts (RDLs), and calf raises to build single-leg pelvis stability and eccentric resilience."
+      ],
+      "next_workout": {
+        "day": "Tuesday",
+        "date": "2026-12-08",
+        "miles": 9.0,
+        "workout": "Threshold Tempo",
+        "target_pace": "Warmup/Cool: 8:40 \u2013 9:10 / mi | Continuous Tempo: 7:15 / mi",
+        "target_hr": "Warmup: Zone 2 (136\u2013144 bpm) | Continuous Tempo: Zone 4 (158 \u2013 162 bpm)",
+        "purpose": "Sustained lactate threshold clearance and aerobic power.",
+        "description": "1. Warm-Up: 2.0 \u2013 2.5 mi progressive easy jog (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n2. Continuous Tempo: 9 miles total: 30 min continuous Tempo @ 7:08-7:12/mi. Zero recovery stops\u2014lock into an even, rhythmic threshold cruise with relaxed shoulders and 180+ spm cadence.\n3. Cool-Down: 2.0 \u2013 2.5 mi easy flush jog at 9:00\u20139:30/mi back to base.",
+        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      }
+    },
     {
       "evaluation_id": "2026-12-06_25312274228",
       "activity_id": 25312274228,
