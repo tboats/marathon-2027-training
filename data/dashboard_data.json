@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T17:32:24.158067",
-    "total_historical_runs": 439,
-    "dataset_date_range": "2025-03-02 to 2026-12-11",
+    "generated_at": "2026-12-12T09:14:40.951245",
+    "total_historical_runs": 440,
+    "dataset_date_range": "2025-03-02 to 2026-12-12",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5904,13 +5904,13 @@
     },
     {
       "month": "2026-12",
-      "total_miles": 70.2,
-      "run_count": 8,
-      "longest_mile": 15.4,
-      "total_elevation_ft": 3678.0,
+      "total_miles": 86.3,
+      "run_count": 9,
+      "longest_mile": 16.1,
+      "total_elevation_ft": 4520.0,
       "avg_ft_per_mile": 52.4,
-      "avg_pace_min_mile": 9.06,
-      "avg_gap_pace_min_mile": 8.75,
+      "avg_pace_min_mile": 9.07,
+      "avg_gap_pace_min_mile": 8.77,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
       "avg_ef": 1.256,
@@ -7320,18 +7320,18 @@
     },
     {
       "date": "2026-12-07",
-      "run_count": 3,
-      "total_miles": 25.2,
-      "total_elevation_ft": 1322.0,
+      "run_count": 4,
+      "total_miles": 41.3,
+      "total_elevation_ft": 2164.0,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_pace": 9.06,
-      "avg_gap_pace": 8.76,
-      "avg_ef": 1.27,
-      "avg_gap_ef": 1.314,
-      "vdot": 32.4,
+      "avg_pace": 9.08,
+      "avg_gap_pace": 8.78,
+      "avg_ef": 1.266,
+      "avg_gap_ef": 1.31,
+      "vdot": 32.3,
       "decoupling_pct": null,
-      "rolling_4w_mpw": 36.1
+      "rolling_4w_mpw": 40.1
     }
   ],
   "daily_time_series": [
@@ -13919,27 +13919,24 @@
       "gap_ef": 1.254,
       "vdot": 30.6,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-12-12",
+      "run_id": "25374930706_ACTIVITY",
+      "distance_miles": 16.07,
+      "duration_seconds": 8826.1,
+      "pace_min_mile": 9.15,
+      "gap_pace_min_mile": 8.85,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 842.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.256,
+      "gap_ef": 1.299,
+      "vdot": 32.0,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24716018260_ACTIVITY",
-      "date": "2026-10-14",
-      "start_time": "2026-10-14T00:15:34Z",
-      "distance_meters": 11082.2,
-      "distance_miles": 6.89,
-      "duration_seconds": 3784.0,
-      "pace_min_mile": 9.16,
-      "elevation_gain_ft": 361.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 8.85,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.255,
-      "gap_ef": 1.298,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24728354450_ACTIVITY",
       "date": "2026-10-15",
@@ -14641,9 +14638,92 @@
       "ef": 1.213,
       "gap_ef": 1.254,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25374930706_ACTIVITY",
+      "date": "2026-12-12",
+      "start_time": "2026-12-12T14:20:11Z",
+      "distance_meters": 25861.9,
+      "distance_miles": 16.07,
+      "duration_seconds": 8826.1,
+      "pace_min_mile": 9.15,
+      "elevation_gain_ft": 842.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 8.85,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.256,
+      "gap_ef": 1.299,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-12-12_25374930706",
+      "activity_id": 25374930706,
+      "date": "2026-12-12",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 11,
+      "day_of_week": "Sat",
+      "day_full": "Saturday",
+      "prescribed": {
+        "miles": 16.0,
+        "workout": "Long Run W/ 4Mi Mp",
+        "target_pace": "Easy: 8:40 \u2013 8:55 / mi | MP Blocks: 7:26 / mi",
+        "target_hr": "Zone 2 (138\u2013146 bpm) / MP Zone 3 (151\u2013155 bpm)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 16.07,
+        "duration_formatted": "146:55",
+        "duration_seconds": 8815.9,
+        "pace_raw": "9:08 / mi",
+        "pace_gap": "9:04 / mi",
+        "avg_hr": 133.0,
+        "max_hr": 147.0,
+        "avg_cadence": 175.5,
+        "max_cadence": 188.0,
+        "elevation_gain_ft": 544.6,
+        "elevation_loss_ft": 557.7,
+        "aerobic_te": 4.5,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 254.4,
+        "strides_gct_ms": 254.4,
+        "vertical_ratio_pct": 8.37,
+        "strides_vr_pct": 8.37,
+        "avg_power_w": 311.0,
+        "max_power_w": 436.0
+      },
+      "scorecard": {
+        "grade": "A+",
+        "distance_adherence_pct": 100.4,
+        "pace_adherence": "Raw 9:08 / mi | Grade-Adjusted 9:04 / mi",
+        "hr_compliance": "Avg HR 133 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 11 Saturday: 16.07 miles at 9:08 / mi (GAP: 9:04 / mi) with an average heart rate of 133 bpm (Grade: A+).",
+      "key_takeaways": [
+        "Adherence: Completed 16.07 mi vs 16.0 mi prescribed (100.4% volume precision).",
+        "Metabolic Control: Averaged 133 bpm heart rate (workout ceiling: 145 bpm).",
+        "Topography Management: Handled +545 ft of climb with appropriate effort modulation.",
+        "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+      ],
+      "intervals_breakdown": null,
+      "next_workout": {
+        "day": "Sunday",
+        "date": "2026-12-13",
+        "miles": 6.0,
+        "workout": "Recovery",
+        "target_pace": "9:15 \u2013 9:45 / mi continuous",
+        "target_hr": "Zone 1 (< 135 bpm ceiling, avg ~128\u2013130 bpm)",
+        "purpose": "Active capillary circulation and cumulative fatigue clearance.",
+        "description": "1. Route: Flat route preferred (avoid steep Seattle grades).\n2. Pace: 9:15\u20139:45/mi. Absolutely no rushing; this is active therapy for legs carrying Saturday fatigue.\n3. Heart Rate: Strictly under 135 bpm. If HR climbs above 135 bpm on a hill, walk until it drops.\n4. Lifting: RUN ONLY \u2014 ZERO LIFTING.",
+        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      }
+    },
     {
       "evaluation_id": "2026-12-11_25367412712",
       "activity_id": 25367412712,
