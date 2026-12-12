@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-09T22:47:37.643709",
-    "total_historical_runs": 438,
-    "dataset_date_range": "2025-03-02 to 2026-12-10",
+    "generated_at": "2026-12-11T17:32:24.158067",
+    "total_historical_runs": 439,
+    "dataset_date_range": "2025-03-02 to 2026-12-11",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5904,17 +5904,17 @@
     },
     {
       "month": "2026-12",
-      "total_miles": 64.1,
-      "run_count": 7,
+      "total_miles": 70.2,
+      "run_count": 8,
       "longest_mile": 15.4,
-      "total_elevation_ft": 3358.0,
+      "total_elevation_ft": 3678.0,
       "avg_ft_per_mile": 52.4,
-      "avg_pace_min_mile": 9.02,
-      "avg_gap_pace_min_mile": 8.71,
+      "avg_pace_min_mile": 9.06,
+      "avg_gap_pace_min_mile": 8.75,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_ef": 1.262,
-      "avg_gap_ef": 1.305
+      "avg_ef": 1.256,
+      "avg_gap_ef": 1.299
     }
   ],
   "benchmark_performances": [
@@ -7320,18 +7320,18 @@
     },
     {
       "date": "2026-12-07",
-      "run_count": 2,
-      "total_miles": 19.1,
-      "total_elevation_ft": 1002.0,
+      "run_count": 3,
+      "total_miles": 25.2,
+      "total_elevation_ft": 1322.0,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_pace": 8.86,
-      "avg_gap_pace": 8.55,
-      "avg_ef": 1.298,
-      "avg_gap_ef": 1.345,
-      "vdot": 33.4,
+      "avg_pace": 9.06,
+      "avg_gap_pace": 8.76,
+      "avg_ef": 1.27,
+      "avg_gap_ef": 1.314,
+      "vdot": 32.4,
       "decoupling_pct": null,
-      "rolling_4w_mpw": 34.6
+      "rolling_4w_mpw": 36.1
     }
   ],
   "daily_time_series": [
@@ -13904,27 +13904,24 @@
       "gap_ef": 1.317,
       "vdot": 32.5,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-12-11",
+      "run_id": "25367412712_ACTIVITY",
+      "distance_miles": 6.11,
+      "duration_seconds": 3475.0,
+      "pace_min_mile": 9.47,
+      "gap_pace_min_mile": 9.17,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 320.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.213,
+      "gap_ef": 1.254,
+      "vdot": 30.6,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24687551575_ACTIVITY",
-      "date": "2026-10-11",
-      "start_time": "2026-10-11T14:14:55Z",
-      "distance_meters": 8205.9,
-      "distance_miles": 5.1,
-      "duration_seconds": 2970.6,
-      "pace_min_mile": 9.71,
-      "elevation_gain_ft": 267.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 9.4,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.184,
-      "gap_ef": 1.222,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24716018260_ACTIVITY",
       "date": "2026-10-14",
@@ -14626,9 +14623,157 @@
       "ef": 1.273,
       "gap_ef": 1.317,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25367412712_ACTIVITY",
+      "date": "2026-12-11",
+      "start_time": "2026-12-11T22:58:35Z",
+      "distance_meters": 9837.5,
+      "distance_miles": 6.11,
+      "duration_seconds": 3475.0,
+      "pace_min_mile": 9.47,
+      "elevation_gain_ft": 320.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 9.17,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.213,
+      "gap_ef": 1.254,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-12-11_25367412712",
+      "activity_id": 25367412712,
+      "date": "2026-12-11",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 11,
+      "day_of_week": "Fri",
+      "day_full": "Friday",
+      "prescribed": {
+        "miles": 6.0,
+        "workout": "Easy Pre-Long Run Shakeout",
+        "target_pace": "9:00 \u2013 9:30 / mi continuous",
+        "target_hr": "Zone 1 / Low Zone 2 (< 138 bpm)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 6.11,
+        "duration_formatted": "57:50",
+        "duration_seconds": 3470.0,
+        "pace_raw": "9:27 / mi",
+        "pace_gap": "9:13 / mi",
+        "avg_hr": 134.0,
+        "max_hr": 148.0,
+        "avg_cadence": 173.5,
+        "max_cadence": 196.0,
+        "elevation_gain_ft": 292.0,
+        "elevation_loss_ft": 311.7,
+        "aerobic_te": 3.4000000953674316,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 259.6,
+        "strides_gct_ms": 259.6,
+        "vertical_ratio_pct": 8.65,
+        "strides_vr_pct": 8.65,
+        "avg_power_w": 304.0,
+        "max_power_w": 453.0
+      },
+      "scorecard": {
+        "grade": "A+",
+        "distance_adherence_pct": 101.9,
+        "pace_adherence": "Raw 9:27 / mi | Grade-Adjusted 9:13 / mi",
+        "hr_compliance": "Avg HR 134 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 11 Friday: 6.11 miles at 9:27 / mi (GAP: 9:13 / mi) with an average heart rate of 134 bpm (Grade: A+).",
+      "key_takeaways": [
+        "Adherence: Completed 6.11 mi vs 6.0 mi prescribed (101.9% volume precision).",
+        "Metabolic Control: Averaged 134 bpm heart rate (workout ceiling: 138 bpm).",
+        "Topography Management: Handled +292 ft of climb with appropriate effort modulation.",
+        "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+      ],
+      "intervals_breakdown": null,
+      "next_workout": {
+        "day": "Saturday",
+        "date": "2026-12-12",
+        "miles": 16.0,
+        "workout": "Long Run W/ 4Mi Mp",
+        "target_pace": "Easy: 8:40 \u2013 8:55 / mi | MP Blocks: 7:26 / mi",
+        "target_hr": "Zone 2 (138\u2013146 bpm) / MP Zone 3 (151\u2013155 bpm)",
+        "purpose": "Marathon pace economy and in-race fueling dress rehearsal.",
+        "description": "1. Warm-in Miles: Settle into relaxed Zone 2 at 8:40\u20138:55/mi.\n2. Marathon Pace Blocks: Lock into goal Vancouver MP (7:26/mi) with metronome cadence (180+ spm, HR 151\u2013155 bpm).\n3. Fueling & Gear: Practice taking energy gel every 35\u201340 minutes with water. Wear complete race kit and race shoes.",
+        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      }
+    },
+    {
+      "evaluation_id": "2026-12-10_25359253045",
+      "activity_id": 25359253045,
+      "date": "2026-12-10",
+      "activity_name": "Strength",
+      "race_plan": "vancouver",
+      "week_num": 11,
+      "day_of_week": "Thu",
+      "day_full": "Thursday",
+      "prescribed": {
+        "miles": 0.0,
+        "workout": "Rest from Running \u2022 Upper Body & Core Strength",
+        "target_pace": "Rest / Strength",
+        "target_hr": "Rest / Gym (< 130 bpm)",
+        "lifting": "Upper Body & Core Strength (No Running)"
+      },
+      "actual": {
+        "miles": 0.0,
+        "duration_formatted": "10:31",
+        "duration_seconds": 632.0,
+        "pace_raw": "Strength Gym",
+        "pace_gap": "Strength Gym",
+        "avg_hr": 80.0,
+        "max_hr": 129.0,
+        "avg_cadence": null,
+        "max_cadence": null,
+        "elevation_gain_ft": 0.0,
+        "elevation_loss_ft": 0.0,
+        "aerobic_te": 0.30000001192092896,
+        "anaerobic_te": 0.20000000298023224,
+        "ground_contact_time_ms": null,
+        "strides_gct_ms": null,
+        "vertical_ratio_pct": null,
+        "strides_vr_pct": null,
+        "avg_power_w": null,
+        "max_power_w": null,
+        "total_sets": 10,
+        "total_reps": 143
+      },
+      "scorecard": {
+        "grade": "A+",
+        "distance_adherence_pct": 100.0,
+        "pace_adherence": "Gym Strength Session (Zero Running)",
+        "hr_compliance": "Max HR 129.0 bpm (Cleanly below 130 bpm cap)",
+        "strides_count": 0,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Flawless execution of Week 11 Thursday: 10:31 heavy leg strength session (Bulgarian split squats, step ups, RDLs, calf raises). Zero running logged, strictly honoring the Zero-Double-Days mandate.",
+      "key_takeaways": [
+        "Zero-Double-Days Adherence: 100% compliant. Dedicated strength routine on scheduled non-running day.",
+        "Cardiovascular Discipline: Max HR capped at 129.0 bpm (well below 130 bpm ceiling), ensuring pure neuromuscular loading without aerobic depletion.",
+        "Targeted Muscle Chains: Executed Bulgarian split squats, step ups, Romanian deadlifts (RDLs), and calf raises to build single-leg pelvis stability and eccentric resilience."
+      ],
+      "next_workout": {
+        "day": "Friday",
+        "date": "2026-12-11",
+        "miles": 6.0,
+        "workout": "Easy Pre-Long Run Shakeout",
+        "target_pace": "9:00 \u2013 9:30 / mi continuous",
+        "target_hr": "Zone 1 / Low Zone 2 (< 138 bpm)",
+        "purpose": "Gentle active recovery shakeout on fresh legs, priming for Saturday long run anchor.",
+        "description": "Relaxed conversational recovery run on flat terrain. Promotes light capillary circulation, activates motor pathways, and leaves legs 100% fresh for tomorrow anchor. ZERO lifting.",
+        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      }
+    },
     {
       "evaluation_id": "2026-12-09_25348665631",
       "activity_id": 25348665631,

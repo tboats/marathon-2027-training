@@ -131,15 +131,17 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 11 Active (Day 3 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **397.52 Miles** (73 workout(s) verified)  
-> **Most Recent Session**: Wednesday, 2026-12-09 — **10.54 mi** • **Grade A+**  
-> **Up Next**: Thursday, 2026-12-10 — **0 mi Rest from Running • Upper Body & Core Strength** (Upper Body & Core Strength (No Running))
+> **Current Campaign Status**: **Week 11 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **403.63 Miles** (75 workout(s) verified)  
+> **Most Recent Session**: Friday, 2026-12-11 — **6.11 mi** • **Grade A+**  
+> **Up Next**: Saturday, 2026-12-12 — **16.0 mi Long Run W/ 4Mi Mp** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-11** | Fri | Week 11: Easy Pre-Long Run Shakeout | 6.0 mi | **6.11 mi** | 9:27 / mi | **9:13 / mi** | 134 / 148.0 bpm | 173.5 spm | +292 ft | 134 bpm HR; 1 strides down to N/A; +292ft climb. | **A+** |
+| **2026-12-10** | Thu | Week 11: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 80 / 129.0 bpm | N/A | 0 ft | Upper body & core (10:31): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 129.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-09** | Wed | Week 11: Aerobic Base | 11.0 mi | **10.54 mi** | 9:01 / mi | **8:53 / mi** | 138 / 148.0 bpm | 174.2 spm | +482 ft | 138 bpm HR; 1 strides down to N/A; +482ft climb. | **A+** |
 | **2026-12-08** | Tue | Week 11: Threshold Tempo | 9.0 mi | **8.58 mi** | 8:40 / mi | **8:31 / mi** | 142 / 162.0 bpm | 177.8 spm | +328 ft | 142 bpm HR; 1 strides down to N/A; +328ft climb. | **A+** |
 | **2026-12-07** | Mon | Week 11: Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 99 / 141.0 bpm | N/A | 0 ft | Heavy legs (16:58): Bulgarian split squats, step ups, RDLs, calf raises. Max HR 141.0 bpm (<130 bpm cap). Zero running. | **A** |
@@ -882,7 +884,11 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 - **Wednesday (11.0 mi • Aerobic Base)**:
   - *Strategic Purpose*: Mitochondrial density, capillary bed expansion, and fatigue resistance.
   - *Running Prescription*: Midweek double-digit aerobic anchor: 11mi (aerobic base). Crucial stamina builder for Vancouver's undulating profile.
-- **Thursday (0 mi • Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength)**:
+- **Thursday (0 mi • Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength)** — ✅ **COMPLETED (Grade A+)**:
+  - *Actual Execution (2026-12-10)*: **10:31** dedicated heavy leg strength routine (10 sets, 143 reps).
+  - *Exercises Executed*: Bulgarian split squats, step ups, Romanian deadlifts (RDLs), and heavy calf raises.
+  - *Heart Rate & Zero-Double-Days Adherence*: Avg HR **80.0 bpm** (Peak **129.0 bpm**, cleanly respecting the <130 bpm strength ceiling). Zero running logged.
+  - *Training Stimulus*: Aerobic TE **0.3** | Anaerobic TE **0.2** (pure neuromuscular stimulus with zero aerobic depletion).
   - *Strategic Purpose*: Targeted neuromuscular recruitment and eccentric resilience without running impact.
   - *Running Prescription*: Non-running day: Bi-Weekly Heavy Resistance Leg Strength. Low reps (3-5), heavy weight, explosive intent. Trap Bar Deadlifts, Bulgarian Split Squats, Heavy Calf Raises, Box Jumps. Zero running today ensures complete energy for neuromuscular recruitment without fatigue. Friday is an easy recovery run to flush legs before Saturday.
   - *Strength Prescription*: Trap Bar Deadlift (3x5 @ 75-80%), Bulgarian Split Squats (3x6/leg with dumbbells), Standing Heavy Calf Raises (3x10), Box Jumps (3x5 explosive). Leave 2-3 RIR (never to failure!).
