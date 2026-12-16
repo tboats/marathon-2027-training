@@ -161,7 +161,7 @@ def get_vancouver_weekly_plan():
         {
             'week': 12, 'phase': 2, 'dates': 'Dec 14 - Dec 20', 'target_miles': 44,
             'long_run': '15 miles easy (Pre-Holiday consolidation)',
-            'midweek_key': '8 miles aerobic + 6 x 150m gentle accelerations',
+            'midweek_key': '8 miles aerobic + 6 x 20s (~100m) strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
             'structure': 'Mon: Rest | Tue: 8mi (easy + strides) | Wed: 9mi (aerobic base) | Thu: 7mi (easy) | Fri: Rest | Sat: 15mi (Long Run) | Sun: 5mi (recovery)',
             'breakdown': '8 + 9 + 7 + 15 + 5 = 44 mi',
             'proxy_checkpoint': 'Adaptation review: baseline readiness ahead of winter block.'
@@ -195,7 +195,7 @@ def get_vancouver_weekly_plan():
         {
             'week': 16, 'phase': 3, 'dates': 'Jan 11 - Jan 17', 'target_miles': 44,
             'long_run': '15 miles total: 10k Tune-Up Race (2.5mi warm + 6.2mi race + 6.3mi long cool)',
-            'midweek_key': '6 miles easy with 4 x 30-second strides',
+            'midweek_key': '6 miles easy + 4 x 20s (~100m) strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
             'structure': 'Mon: Rest | Tue: 6mi (easy + strides) | Wed: 9mi (aerobic) | Thu: 6mi (easy) | Fri: Rest | Sat: 8mi (easy) | Sun: 15mi (10k Tune-up Race Day)',
             'breakdown': '6 + 9 + 6 + 8 + 15 = 44 mi',
             'proxy_checkpoint': 'Benchmark 2: 10k Race sub-43:00 (VDOT 49.0 confirmed!).'
@@ -221,7 +221,7 @@ def get_vancouver_weekly_plan():
         {
             'week': 19, 'phase': 4, 'dates': 'Feb 01 - Feb 07', 'target_miles': 54,
             'long_run': '17 miles with 6 miles @ Goal MP (7:26/mi)',
-            'midweek_key': '10 miles total: 8mi aerobic + 6 x 200m turnover strides',
+            'midweek_key': '10 miles total: 9.4mi aerobic + 6 x 20s (~100m) turnover strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
             'structure': 'Mon: 4mi (recovery) | Tue: 10mi (aerobic + strides) | Wed: 11mi (aerobic base) | Thu: 7mi (easy) | Fri: Rest | Sat: 17mi (Long Run w/ 6mi MP) | Sun: 5mi (recovery)',
             'breakdown': '4 + 10 + 11 + 7 + 17 + 5 = 54 mi',
             'proxy_checkpoint': 'MP HR Convergence: verify HR < 156 bpm during 6mi @ 7:26.'

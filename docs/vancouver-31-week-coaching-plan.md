@@ -765,7 +765,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | Day | Miles | Activity Focus | Workout Name | Prescribed Pace | Target Heart Rate | Strength / Lifting Assignment |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🧘 Bodyweight Leg & Core Stability (Maui) | Rest / Mobility | Rest (< 130 bpm) | 🧘 Bodyweight Leg & Core Stability (No Running) |
-| **Tue** | **8 mi** | **RUN ONLY** | Aerobic + Strides (Maui) | 8:35 – 9:05 / mi (strides @ mile pace) | Zone 2 base w/ Zone 4-5 surges | None |
+| **Tue** | **8 mi** | **RUN ONLY** | Aerobic + Strides (Maui) | Base: 8:35–9:05/mi | Strides: 20s (~100m) @ 5:30–5:50/mi | Zone 2 (136–144 bpm) | Walk-back 45–60s to <125 bpm | None |
 | **Wed** | **7 mi** | **RUN ONLY** | Steady Aerobic (Maui Travel Home) | 8:35 – 9:15 / mi (humidity adj.) | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core (Thanksgiving) | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
 | **Fri** | **6 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout (Seattle) | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
@@ -910,7 +910,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 
 ### Week 12: Dec 14 - Dec 20 — Target: 44 Miles (Phase 2)
 > **Anchor Long Run**: 15 miles easy (Pre-Holiday consolidation)  
-> **Midweek Quality Session**: 8 miles aerobic + 6 x 150m gentle accelerations  
+> **Midweek Quality Session**: 8 miles aerobic + 6 x 20s (~100m) strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)  
 > **Milestone / Proxy Checkpoint**: Adaptation review: baseline readiness ahead of winter block.  
 > **Structure**: `Mon: Rest (Core) | Tue: 8mi (Easy) | Wed: 9mi (Aerobic Base) | Thu: Rest (Upper Body) | Fri: 7mi (Easy Pre-Long Run Shakeout) | Sat: 15mi (Long Run) | Sun: 5mi (Recovery)`  
 > **Arithmetic Breakdown**: `8 + 9 + 7 + 15 + 5 = 44 mi`
@@ -918,7 +918,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | Day | Miles | Activity Focus | Workout Name | Prescribed Pace | Target Heart Rate | Strength / Lifting Assignment |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🧘 Core & Pelvic Hip Stability | Rest / Mobility | Rest (< 100 bpm) | 🧘 Core & Pelvic Hip Stability (No Running) |
-| **Tue** | **8 mi** | **RUN ONLY** | Easy + Strides | 8:35 – 9:05 / mi (strides @ mile pace) | Zone 2 base w/ Zone 4-5 surges | None |
+| **Tue** | **8 mi** | **RUN ONLY** | Easy + Strides | Base: 8:35–9:05/mi | Strides: 20s (~100m) @ 5:30–5:50/mi | Zone 2 (136–144 bpm) | Walk-back 45–60s to <125 bpm | None |
 | **Wed** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
 | **Fri** | **7 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
@@ -1090,7 +1090,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 
 ### Week 16: Jan 11 - Jan 17 — Target: 44 Miles (Phase 3)
 > **Anchor Long Run**: 15 miles total: 10k Tune-Up Race (2.5mi warm + 6.2mi race + 6.3mi long cool)  
-> **Midweek Quality Session**: 6 miles easy with 4 x 30-second strides  
+> **Midweek Quality Session**: 6 miles easy + 4 x 20s (~100m) strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)  
 > **Milestone / Proxy Checkpoint**: Benchmark 2: 10k Race sub-43:00 (VDOT 49.0 confirmed!).  
 > **Structure**: `Mon: Rest (Core) | Tue: 6mi (Easy) | Wed: 9mi (Aerobic) | Thu: Rest (Upper Body) | Fri: 6mi (Easy Pre-Long Run Shakeout) | Sat: 8mi (Easy) | Sun: 15mi (10K Tune-Up Race Day)`  
 > **Arithmetic Breakdown**: `6 + 9 + 6 + 8 + 15 = 44 mi`
@@ -1098,7 +1098,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | Day | Miles | Activity Focus | Workout Name | Prescribed Pace | Target Heart Rate | Strength / Lifting Assignment |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🧘 Core & Pelvic Hip Stability | Rest / Mobility | Rest (< 100 bpm) | 🧘 Core & Pelvic Hip Stability (No Running) |
-| **Tue** | **6 mi** | **RUN ONLY** | Easy + Strides | 8:35 – 9:05 / mi (strides @ mile pace) | Zone 2 base w/ Zone 4-5 surges | None |
+| **Tue** | **6 mi** | **RUN ONLY** | Easy + Strides | Base: 8:35–9:05/mi | Strides: 20s (~100m) @ 5:30–5:50/mi | Zone 2 (136–144 bpm) | Walk-back 45–60s to <125 bpm | None |
 | **Wed** | **9 mi** | **RUN ONLY** | Aerobic | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
 | **Fri** | **6 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
@@ -1222,7 +1222,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 
 ### Week 19: Feb 01 - Feb 07 — Target: 54 Miles (Phase 4)
 > **Anchor Long Run**: 17 miles with 6 miles @ Goal MP (7:26/mi)  
-> **Midweek Quality Session**: 10 miles total: 8mi aerobic + 6 x 200m turnover strides  
+> **Midweek Quality Session**: 10 miles total: 9.4mi aerobic + 6 x 20s (~100m) turnover strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)  
 > **Milestone / Proxy Checkpoint**: MP HR Convergence: verify HR < 156 bpm during 6mi @ 7:26.  
 > **Structure**: `Mon: Rest (Legs 1/2w) | Tue: 10mi (Aerobic) | Wed: 12mi (Aerobic Base) | Thu: Rest (Upper Body) | Fri: 7mi (Easy Pre-Long Run Shakeout) | Sat: 19mi (Long Run W/ 6Mi Mp) | Sun: 6mi (Recovery)`  
 > **Arithmetic Breakdown**: `10 + 12 + 7 + 19 + 6 = 54 mi`
@@ -1230,7 +1230,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | Day | Miles | Activity Focus | Workout Name | Prescribed Pace | Target Heart Rate | Strength / Lifting Assignment |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength | Rest / Strength | Rest / Gym (< 130 bpm) | 🏋️ Bi-Weekly Heavy Leg Strength (No Running) |
-| **Tue** | **10 mi** | **RUN ONLY** | Aerobic + Strides | 8:35 – 9:05 / mi (strides @ mile pace) | Zone 2 base w/ Zone 4-5 surges | None |
+| **Tue** | **10 mi** | **RUN ONLY** | Aerobic + Strides | Base: 8:35–9:05/mi | Strides: 20s (~100m) @ 5:30–5:50/mi | Zone 2 (136–144 bpm) | Walk-back 45–60s to <125 bpm | None |
 | **Wed** | **12 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
 | **Fri** | **7 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
@@ -1538,7 +1538,7 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | Day | Miles | Activity Focus | Workout Name | Prescribed Pace | Target Heart Rate | Strength / Lifting Assignment |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🧘 Core & Pelvic Hip Stability | Rest / Strength | Rest / Gym (< 130 bpm) | 🧘 Core & Pelvic Hip Stability (No Running) |
-| **Tue** | **9 mi** | **RUN ONLY** | Aerobic + Strides | 8:35 – 9:05 / mi (strides @ mile pace) | Zone 2 base w/ Zone 4-5 surges | None |
+| **Tue** | **9 mi** | **RUN ONLY** | Aerobic + Strides | Base: 8:35–9:05/mi | Strides: 20s (~100m) @ 5:30–5:50/mi | Zone 2 (136–144 bpm) | Walk-back 45–60s to <125 bpm | None |
 | **Wed** | **11 mi** | **RUN ONLY** | Steady Aerobic | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
 | **Fri** | **7 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
