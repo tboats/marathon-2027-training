@@ -1,5 +1,70 @@
 [
   {
+    "evaluation_id": "2026-12-19_25445806463",
+    "activity_id": 25445806463,
+    "date": "2026-12-19",
+    "activity_name": "Seattle Running",
+    "race_plan": "vancouver",
+    "week_num": 12,
+    "day_of_week": "Sat",
+    "day_full": "Saturday",
+    "prescribed": {
+      "miles": 15.0,
+      "workout": "Long Run",
+      "target_pace": "8:40 \u2013 9:15 / mi continuous",
+      "target_hr": "Zone 2 (138 \u2013 146 bpm strict ceiling)",
+      "lifting": "None (Running Only)"
+    },
+    "actual": {
+      "miles": 15.03,
+      "duration_formatted": "137:20",
+      "duration_seconds": 8240.3,
+      "pace_raw": "9:08 / mi",
+      "pace_gap": "9:02 / mi",
+      "avg_hr": 138.0,
+      "max_hr": 167.0,
+      "avg_cadence": 177.7,
+      "max_cadence": 212.0,
+      "elevation_gain_ft": 521.7,
+      "elevation_loss_ft": 557.7,
+      "aerobic_te": 4.900000095367432,
+      "anaerobic_te": 0.6000000238418579,
+      "ground_contact_time_ms": 252.2,
+      "strides_gct_ms": 252.2,
+      "vertical_ratio_pct": 8.31,
+      "strides_vr_pct": 8.31,
+      "avg_power_w": 311.0,
+      "max_power_w": 456.0
+    },
+    "scorecard": {
+      "grade": "A+",
+      "distance_adherence_pct": 100.2,
+      "pace_adherence": "Raw 9:08 / mi | Grade-Adjusted 9:02 / mi",
+      "hr_compliance": "Avg HR 138 bpm (Zone 2 compliant)",
+      "strides_count": 1,
+      "strides_peak_pace": "N/A"
+    },
+    "executive_summary": "Evaluation for Week 12 Saturday: 15.03 miles at 9:08 / mi (GAP: 9:02 / mi) with an average heart rate of 138 bpm (Grade: A+).",
+    "key_takeaways": [
+      "Adherence: Completed 15.03 mi vs 15.0 mi prescribed (100.2% volume precision).",
+      "Metabolic Control: Averaged 138 bpm heart rate (workout ceiling: 145 bpm).",
+      "Topography Management: Handled +522 ft of climb with appropriate effort modulation.",
+      "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+    ],
+    "intervals_breakdown": null,
+    "next_workout": {
+      "day": "Sunday",
+      "date": "2026-12-20",
+      "miles": 5.0,
+      "workout": "Recovery",
+      "target_pace": "9:15 \u2013 9:45 / mi continuous",
+      "target_hr": "Zone 1 (< 135 bpm ceiling, avg ~128\u2013130 bpm)",
+      "purpose": "Active capillary circulation and cumulative fatigue clearance.",
+      "description": "1. Route: Flat route preferred (avoid steep Seattle grades).\n2. Pace: 9:15\u20139:45/mi. Absolutely no rushing; this is active therapy for legs carrying Saturday fatigue.\n3. Heart Rate: Strictly under 135 bpm. If HR climbs above 135 bpm on a hill, walk until it drops.\n4. Lifting: RUN ONLY \u2014 ZERO LIFTING.",
+      "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+    }
+  },
+  {
     "evaluation_id": "2026-12-18_25439055679",
     "activity_id": 25439055679,
     "date": "2026-12-18",

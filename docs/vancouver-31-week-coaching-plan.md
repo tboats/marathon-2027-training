@@ -131,15 +131,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 12 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **449.03 Miles** (82 workout(s) verified)  
-> **Most Recent Session**: Friday, 2026-12-18 — **6.21 mi** • **Grade A-**  
-> **Up Next**: Saturday, 2026-12-19 — **15.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 12 Active (Day 6 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **464.06 Miles** (83 workout(s) verified)  
+> **Most Recent Session**: Saturday, 2026-12-19 — **15.03 mi** • **Grade A+**  
+> **Up Next**: Sunday, 2026-12-20 — **5.0 mi Recovery** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-19** | Sat | Week 12: Long Run | 15.0 mi | **15.03 mi** | 9:08 / mi | **9:02 / mi** | 138 / 167.0 bpm | 177.7 spm | +522 ft | 138 bpm HR; 1 strides down to N/A; +522ft climb. | **A+** |
 | **2026-12-18** | Fri | Week 12: Easy Pre-Long Run Shakeout | 7.0 mi | **6.21 mi** | 9:30 / mi | **9:18 / mi** | 135 / 151.0 bpm | 172.1 spm | +318 ft | 135 bpm HR; 1 strides down to N/A; +318ft climb. | **A-** |
 | **2026-12-17** | Thu | Week 12: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 77 / 116.0 bpm | N/A | 0 ft | Upper body & core (12:32): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 116.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-16** | Wed | Week 12: Aerobic Base | 9.0 mi | **9.03 mi** | 8:59 / mi | **8:51 / mi** | 137 / 149.0 bpm | 174.6 spm | +407 ft | 137 bpm HR; 1 strides down to N/A; +407ft climb. | **A+** |
