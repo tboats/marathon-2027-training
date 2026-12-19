@@ -131,15 +131,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 12 Active (Day 4 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **442.82 Miles** (81 workout(s) verified)  
-> **Most Recent Session**: Thursday, 2026-12-17 — **🏋️ Heavy Leg Strength Routine (12:32)** • **Grade A+**  
-> **Up Next**: Friday, 2026-12-18 — **7.0 mi Easy Pre-Long Run Shakeout** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 12 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **449.03 Miles** (82 workout(s) verified)  
+> **Most Recent Session**: Friday, 2026-12-18 — **6.21 mi** • **Grade A-**  
+> **Up Next**: Saturday, 2026-12-19 — **15.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-18** | Fri | Week 12: Easy Pre-Long Run Shakeout | 7.0 mi | **6.21 mi** | 9:30 / mi | **9:18 / mi** | 135 / 151.0 bpm | 172.1 spm | +318 ft | 135 bpm HR; 1 strides down to N/A; +318ft climb. | **A-** |
 | **2026-12-17** | Thu | Week 12: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 77 / 116.0 bpm | N/A | 0 ft | Upper body & core (12:32): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 116.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-16** | Wed | Week 12: Aerobic Base | 9.0 mi | **9.03 mi** | 8:59 / mi | **8:51 / mi** | 137 / 149.0 bpm | 174.6 spm | +407 ft | 137 bpm HR; 1 strides down to N/A; +407ft climb. | **A+** |
 | **2026-12-15** | Tue | Week 12: Easy + Strides | 8.0 mi | **8.03 mi** | 8:56 / mi | **8:47 / mi** | 138 / 162.0 bpm | 174.2 spm | +308 ft | 138 bpm HR; 6 strides down to 5:48 / mi (cadence up to 215 spm); +308ft climb. | **A+** |

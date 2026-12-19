@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T21:08:48.975325",
-    "total_historical_runs": 443,
-    "dataset_date_range": "2025-03-02 to 2026-12-17",
+    "generated_at": "2026-12-18T20:49:30.426995",
+    "total_historical_runs": 444,
+    "dataset_date_range": "2025-03-02 to 2026-12-19",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5904,17 +5904,17 @@
     },
     {
       "month": "2026-12",
-      "total_miles": 109.4,
-      "run_count": 12,
+      "total_miles": 115.6,
+      "run_count": 13,
       "longest_mile": 16.1,
-      "total_elevation_ft": 5732.0,
+      "total_elevation_ft": 6058.0,
       "avg_ft_per_mile": 52.4,
-      "avg_pace_min_mile": 9.11,
-      "avg_gap_pace_min_mile": 8.8,
+      "avg_pace_min_mile": 9.13,
+      "avg_gap_pace_min_mile": 8.82,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_ef": 1.252,
-      "avg_gap_ef": 1.295
+      "avg_ef": 1.248,
+      "avg_gap_ef": 1.291
     }
   ],
   "benchmark_performances": [
@@ -7335,18 +7335,18 @@
     },
     {
       "date": "2026-12-14",
-      "run_count": 2,
-      "total_miles": 17.1,
-      "total_elevation_ft": 894.0,
+      "run_count": 3,
+      "total_miles": 23.3,
+      "total_elevation_ft": 1220.0,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_pace": 8.98,
-      "avg_gap_pace": 8.67,
-      "avg_ef": 1.28,
-      "avg_gap_ef": 1.325,
-      "vdot": 32.8,
+      "avg_pace": 9.16,
+      "avg_gap_pace": 8.86,
+      "avg_ef": 1.255,
+      "avg_gap_ef": 1.299,
+      "vdot": 32.0,
       "decoupling_pct": null,
-      "rolling_4w_mpw": 37.4
+      "rolling_4w_mpw": 39.0
     }
   ],
   "daily_time_series": [
@@ -13994,27 +13994,24 @@
       "gap_ef": 1.321,
       "vdot": 32.7,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-12-19",
+      "run_id": "25439055679_ACTIVITY",
+      "distance_miles": 6.21,
+      "duration_seconds": 3553.7,
+      "pace_min_mile": 9.53,
+      "gap_pace_min_mile": 9.23,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 326.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.206,
+      "gap_ef": 1.246,
+      "vdot": 30.3,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24769400707_ACTIVITY",
-      "date": "2026-10-18",
-      "start_time": "2026-10-18T14:05:41Z",
-      "distance_meters": 8126.3,
-      "distance_miles": 5.05,
-      "duration_seconds": 2828.9,
-      "pace_min_mile": 9.34,
-      "elevation_gain_ft": 265.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 9.03,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.231,
-      "gap_ef": 1.273,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24797875278_ACTIVITY",
       "date": "2026-10-21",
@@ -14716,9 +14713,92 @@
       "ef": 1.276,
       "gap_ef": 1.321,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25439055679_ACTIVITY",
+      "date": "2026-12-19",
+      "start_time": "2026-12-19T00:40:33Z",
+      "distance_meters": 9998.5,
+      "distance_miles": 6.21,
+      "duration_seconds": 3553.7,
+      "pace_min_mile": 9.53,
+      "elevation_gain_ft": 326.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 9.23,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.206,
+      "gap_ef": 1.246,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-12-18_25439055679",
+      "activity_id": 25439055679,
+      "date": "2026-12-18",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 12,
+      "day_of_week": "Fri",
+      "day_full": "Friday",
+      "prescribed": {
+        "miles": 7.0,
+        "workout": "Easy Pre-Long Run Shakeout",
+        "target_pace": "9:00 \u2013 9:30 / mi continuous",
+        "target_hr": "Zone 1 / Low Zone 2 (< 138 bpm)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 6.21,
+        "duration_formatted": "59:06",
+        "duration_seconds": 3546.1,
+        "pace_raw": "9:30 / mi",
+        "pace_gap": "9:18 / mi",
+        "avg_hr": 135.0,
+        "max_hr": 151.0,
+        "avg_cadence": 172.1,
+        "max_cadence": 198.0,
+        "elevation_gain_ft": 318.2,
+        "elevation_loss_ft": 318.2,
+        "aerobic_te": 3.4000000953674316,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 261.7,
+        "strides_gct_ms": 261.7,
+        "vertical_ratio_pct": 8.7,
+        "strides_vr_pct": 8.7,
+        "avg_power_w": 308.0,
+        "max_power_w": 517.0
+      },
+      "scorecard": {
+        "grade": "A-",
+        "distance_adherence_pct": 88.8,
+        "pace_adherence": "Raw 9:30 / mi | Grade-Adjusted 9:18 / mi",
+        "hr_compliance": "Avg HR 135 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 12 Friday: 6.21 miles at 9:30 / mi (GAP: 9:18 / mi) with an average heart rate of 135 bpm (Grade: A-).",
+      "key_takeaways": [
+        "Adherence: Completed 6.21 mi vs 7.0 mi prescribed (88.8% volume precision).",
+        "Metabolic Control: Averaged 135 bpm heart rate (workout ceiling: 138 bpm).",
+        "Topography Management: Handled +318 ft of climb with appropriate effort modulation.",
+        "\u26a0\ufe0f Coach Deduction: Slightly short on volume (85-93%)"
+      ],
+      "intervals_breakdown": null,
+      "next_workout": {
+        "day": "Saturday",
+        "date": "2026-12-19",
+        "miles": 15.0,
+        "workout": "Long Run",
+        "target_pace": "8:40 \u2013 9:15 / mi continuous",
+        "target_hr": "Zone 2 (138 \u2013 146 bpm strict ceiling)",
+        "purpose": "Long aerobic endurance and fat oxidation.",
+        "description": "1. Miles 0.0 \u2013 2.0: Warm-in cruise at 9:00\u20139:15/mi (Low Zone 2: 136\u2013140 bpm).\n2. Main Miles: Settle into 8:40\u20138:55/mi (Zone 2: 140\u2013146 bpm). Cap HR strictly at 146 bpm on hills.\n3. Final Miles: Maintain relaxed shoulders and upright posture through completion. 15mi (Long Run). \ud83e\udd63 FUELING: Pre-run carbs 45-60 min before (toast/banana + espresso); 1 gel every 40-45 mins with water to train gut.",
+        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      }
+    },
     {
       "evaluation_id": "2026-12-17_25430143286",
       "activity_id": 25430143286,
