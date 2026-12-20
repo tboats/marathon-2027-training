@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T11:21:51.413525",
-    "total_historical_runs": 445,
-    "dataset_date_range": "2025-03-02 to 2026-12-19",
+    "generated_at": "2026-12-20T11:01:56.362772",
+    "total_historical_runs": 446,
+    "dataset_date_range": "2025-03-02 to 2026-12-20",
     "current_date": "2026-09-27",
     "target_race_name": "BMO Vancouver Marathon 2027",
     "target_race_date": "2027-05-02",
@@ -5904,17 +5904,17 @@
     },
     {
       "month": "2026-12",
-      "total_miles": 130.6,
-      "run_count": 14,
+      "total_miles": 137.0,
+      "run_count": 15,
       "longest_mile": 16.1,
-      "total_elevation_ft": 6846.0,
+      "total_elevation_ft": 7179.0,
       "avg_ft_per_mile": 52.4,
-      "avg_pace_min_mile": 9.13,
-      "avg_gap_pace_min_mile": 8.83,
+      "avg_pace_min_mile": 9.17,
+      "avg_gap_pace_min_mile": 8.87,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_ef": 1.249,
-      "avg_gap_ef": 1.292
+      "avg_ef": 1.242,
+      "avg_gap_ef": 1.284
     }
   ],
   "benchmark_performances": [
@@ -7335,18 +7335,18 @@
     },
     {
       "date": "2026-12-14",
-      "run_count": 4,
-      "total_miles": 38.3,
-      "total_elevation_ft": 2008.0,
+      "run_count": 5,
+      "total_miles": 44.6,
+      "total_elevation_ft": 2341.0,
       "avg_hr": 140.0,
       "avg_cadence_spm": 177.0,
-      "avg_pace": 9.16,
-      "avg_gap_pace": 8.85,
-      "avg_ef": 1.256,
-      "avg_gap_ef": 1.299,
-      "vdot": 32.0,
+      "avg_pace": 9.34,
+      "avg_gap_pace": 9.04,
+      "avg_ef": 1.233,
+      "avg_gap_ef": 1.275,
+      "vdot": 31.2,
       "decoupling_pct": null,
-      "rolling_4w_mpw": 42.8
+      "rolling_4w_mpw": 44.3
     }
   ],
   "daily_time_series": [
@@ -14024,27 +14024,24 @@
       "gap_ef": 1.301,
       "vdot": 32.0,
       "decoupling_pct": null
+    },
+    {
+      "date": "2026-12-20",
+      "run_id": "25455257364_ACTIVITY",
+      "distance_miles": 6.35,
+      "duration_seconds": 3837.1,
+      "pace_min_mile": 10.08,
+      "gap_pace_min_mile": 9.77,
+      "avg_hr": 140.0,
+      "elevation_gain_ft": 333.0,
+      "elevation_ft_per_mile": 52.4,
+      "ef": 1.141,
+      "gap_ef": 1.177,
+      "vdot": 28.2,
+      "decoupling_pct": null
     }
   ],
   "recent_runs": [
-    {
-      "run_id": "24809323628_ACTIVITY",
-      "date": "2026-10-21",
-      "start_time": "2026-10-21T23:55:15Z",
-      "distance_meters": 13748.7,
-      "distance_miles": 8.54,
-      "duration_seconds": 4505.0,
-      "pace_min_mile": 8.79,
-      "elevation_gain_ft": 448.0,
-      "elevation_ft_per_mile": 52.4,
-      "gap_pace_min_mile": 8.48,
-      "avg_hr": 140.0,
-      "max_hr": 162,
-      "avg_cadence_spm": 177.0,
-      "ef": 1.308,
-      "gap_ef": 1.355,
-      "decoupling_pct": null
-    },
     {
       "run_id": "24830691811_ACTIVITY",
       "date": "2026-10-24",
@@ -14746,9 +14743,92 @@
       "ef": 1.258,
       "gap_ef": 1.301,
       "decoupling_pct": null
+    },
+    {
+      "run_id": "25455257364_ACTIVITY",
+      "date": "2026-12-20",
+      "start_time": "2026-12-20T15:03:47Z",
+      "distance_meters": 10214.8,
+      "distance_miles": 6.35,
+      "duration_seconds": 3837.1,
+      "pace_min_mile": 10.08,
+      "elevation_gain_ft": 333.0,
+      "elevation_ft_per_mile": 52.4,
+      "gap_pace_min_mile": 9.77,
+      "avg_hr": 140.0,
+      "max_hr": 162,
+      "avg_cadence_spm": 177.0,
+      "ef": 1.141,
+      "gap_ef": 1.177,
+      "decoupling_pct": null
     }
   ],
   "coach_evaluations": [
+    {
+      "evaluation_id": "2026-12-20_25455257364",
+      "activity_id": 25455257364,
+      "date": "2026-12-20",
+      "activity_name": "Seattle Running",
+      "race_plan": "vancouver",
+      "week_num": 12,
+      "day_of_week": "Sun",
+      "day_full": "Sunday",
+      "prescribed": {
+        "miles": 5.0,
+        "workout": "Recovery",
+        "target_pace": "9:15 \u2013 9:45 / mi continuous",
+        "target_hr": "Zone 1 (< 135 bpm ceiling, avg ~128\u2013130 bpm)",
+        "lifting": "None (Running Only)"
+      },
+      "actual": {
+        "miles": 6.35,
+        "duration_formatted": "63:54",
+        "duration_seconds": 3834.8,
+        "pace_raw": "10:04 / mi",
+        "pace_gap": "9:48 / mi",
+        "avg_hr": 128.0,
+        "max_hr": 147.0,
+        "avg_cadence": 174.2,
+        "max_cadence": 190.0,
+        "elevation_gain_ft": 374.0,
+        "elevation_loss_ft": 377.3,
+        "aerobic_te": 3.0999999046325684,
+        "anaerobic_te": 0.0,
+        "ground_contact_time_ms": 262.6,
+        "strides_gct_ms": 262.6,
+        "vertical_ratio_pct": 8.87,
+        "strides_vr_pct": 8.87,
+        "avg_power_w": 293.0,
+        "max_power_w": 423.0
+      },
+      "scorecard": {
+        "grade": "A-",
+        "distance_adherence_pct": 126.9,
+        "pace_adherence": "Raw 10:04 / mi | Grade-Adjusted 9:48 / mi",
+        "hr_compliance": "Avg HR 128 bpm (Zone 2 compliant)",
+        "strides_count": 1,
+        "strides_peak_pace": "N/A"
+      },
+      "executive_summary": "Evaluation for Week 12 Sunday: 6.35 miles at 10:04 / mi (GAP: 9:48 / mi) with an average heart rate of 128 bpm (Grade: A-).",
+      "key_takeaways": [
+        "Adherence: Completed 6.35 mi vs 5.0 mi prescribed (126.9% volume precision).",
+        "Metabolic Control: Averaged 128 bpm heart rate (workout ceiling: 138 bpm).",
+        "Topography Management: Handled +374 ft of climb with appropriate effort modulation.",
+        "\u26a0\ufe0f Coach Deduction: Over-distance (115-130%): ran beyond prescribed ceiling"
+      ],
+      "intervals_breakdown": null,
+      "next_workout": {
+        "day": "Monday",
+        "date": "2026-12-21",
+        "miles": 0,
+        "workout": "Rest from Running \u2022 \ud83c\udfcb\ufe0f Bi-Weekly Heavy Leg Strength",
+        "target_pace": "Rest / Gym",
+        "target_hr": "Rest / Gym (< 130 bpm ceiling)",
+        "purpose": "Targeted neuromuscular recruitment and eccentric resilience without running impact.",
+        "description": "Non-running day: Bi-Weekly Heavy Resistance Leg Strength. Low reps (3-5), heavy weight, explosive intent. Trap Bar Deadlifts, Split Squats / Step-Ups, Heavy Calf Raises, Box Jumps. Monday placement protects the Saturday long run with 120 hours of recovery. Tuesday hill surges act as a light dynamic flush.",
+        "lifting_rule": "\ud83c\udfcb\ufe0f Bi-Weekly Heavy Leg Strength (No Running)"
+      }
+    },
     {
       "evaluation_id": "2026-12-19_25445806463",
       "activity_id": 25445806463,

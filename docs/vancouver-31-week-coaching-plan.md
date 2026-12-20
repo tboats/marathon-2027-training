@@ -131,15 +131,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 12 Active (Day 6 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **464.06 Miles** (83 workout(s) verified)  
-> **Most Recent Session**: Saturday, 2026-12-19 — **15.03 mi** • **Grade A+**  
-> **Up Next**: Sunday, 2026-12-20 — **5.0 mi Recovery** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 12 Complete (7 of 7 Days Complete • 100% Archived) — Advancing to Week 13** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **470.41 Miles** (84 workout(s) verified)  
+> **Most Recent Session**: Sunday, 2026-12-20 — **6.35 mi** • **Grade A-**  
+> **Up Next**: Monday, 2026-12-21 — **0 mi Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength** (🏋️ Bi-Weekly Heavy Leg Strength (No Running))
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-20** | Sun | Week 12: Recovery | 5.0 mi | **6.35 mi** | 10:04 / mi | **9:48 / mi** | 128 / 147.0 bpm | 174.2 spm | +374 ft | 128 bpm HR; 1 strides down to N/A; +374ft climb. | **A-** |
 | **2026-12-19** | Sat | Week 12: Long Run | 15.0 mi | **15.03 mi** | 9:08 / mi | **9:02 / mi** | 138 / 167.0 bpm | 177.7 spm | +522 ft | 138 bpm HR; 1 strides down to N/A; +522ft climb. | **A+** |
 | **2026-12-18** | Fri | Week 12: Easy Pre-Long Run Shakeout | 7.0 mi | **6.21 mi** | 9:30 / mi | **9:18 / mi** | 135 / 151.0 bpm | 172.1 spm | +318 ft | 135 bpm HR; 1 strides down to N/A; +318ft climb. | **A-** |
 | **2026-12-17** | Thu | Week 12: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 77 / 116.0 bpm | N/A | 0 ft | Upper body & core (12:32): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 116.0 bpm (<130 bpm cap). Zero running. | **A+** |
