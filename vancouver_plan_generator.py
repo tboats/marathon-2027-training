@@ -426,19 +426,27 @@ def get_vancouver_daily_details(week_num, week_dict):
                     purpose_str = "Maximal aerobic capacity (VO2max) and threshold benchmark test."
                     desc_str = "1. Warm-Up: 2.0 mi progressive easy jog with 4 x 20-second strides.\n2. 5K Benchmark: 3.1 miles all-out time trial effort (target: sub-21:30, 6:50–6:55/mi average). Flat course or track required.\n3. Cool-Down: 2.9 miles very easy recovery jog."
                 elif 'Interval' in d_desc or 'cruise' in d_desc.lower() or 'T-intervals' in d_desc or 'intervals' in d_desc.lower() or '2x' in d_desc.lower() or '3x' in d_desc.lower():
-                    pace_str = "Warmup/Cool: 8:40 – 9:10 / mi | Threshold Reps: 7:00 – 7:10 / mi | Recovery Jogs: 9:00 / mi"
+                    raw_midweek = week_dict.get('midweek_key', d_desc)
+                    quality_spec = raw_midweek.split(':', 1)[1].strip() if ':' in raw_midweek else raw_midweek
+                    pace_str = "Warmup/Cool: 8:40 – 9:10 / mi | Threshold Reps: 7:00 – 7:10 / mi | Recovery Jogs: 9:45 – 10:15 / mi"
                     hr_zone_str = "Warmup: Zone 2 (136–144 bpm) | Threshold: Zone 4 (158 – 164 bpm) | Recovery: < 140 bpm"
                     purpose_str = "Lactate threshold velocity expansion and clearance rate."
-                    desc_str = f"1. Warm-Up: 1.5 – 2.0 mi progressive easy jog (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n2. Quality Work: {d_desc} at strict lactate threshold pace (7:00–7:10/mi, HR 158–164 bpm). Maintain relaxed shoulders, snappy 180 spm cadence.\n3. Recovery Jogs: 400m / 2:00 easy jog at 9:00/mi between reps. Let HR drop under 140 bpm.\n4. Cool-Down: 1.0 – 1.5 mi very easy flush jog at 9:00–9:30/mi back to base."
+                    desc_str = (
+                        f"1. Warm-Up: 1.5 – 2.0 mi progressive easy jog down to the flat path (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n"
+                        f"2. Quality Work: {quality_spec} at strict lactate threshold effort (HR 158–164 bpm). Maintain relaxed shoulders, snappy 180+ spm cadence.\n"
+                        f"3. Recovery Jogs: Light rhythmic jog (~9:45–10:15/mi) between reps per the prescription above—keep legs turning over smoothly so HR drops under 140 bpm without stiffening up.\n"
+                        f"4. Cool-Down: 1.0 – 1.5 mi easy flush (9:00–9:30/mi on the flat path, then surrender pace on the final climb home to keep HR < 142 bpm)."
+                    )
                 elif 'tempo' in d_desc.lower():
-                    midweek_detail = week_dict.get('midweek_key', d_desc)
+                    raw_midweek = week_dict.get('midweek_key', d_desc)
+                    quality_spec = raw_midweek.split(':', 1)[1].strip() if ':' in raw_midweek else raw_midweek
                     pace_str = "Warmup/Cool: 8:40 – 9:10 / mi | Continuous Tempo: 7:15 / mi"
                     hr_zone_str = "Warmup: Zone 2 (136–144 bpm) | Continuous Tempo: Zone 4 (158 – 162 bpm)"
                     purpose_str = "Sustained lactate threshold clearance and aerobic power."
                     desc_str = (
-                        f"1. Warm-Up: 2.0 – 2.5 mi progressive easy jog (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n"
-                        f"2. Continuous Tempo: {midweek_detail}. Zero recovery stops—lock into an even, rhythmic threshold cruise with relaxed shoulders and 180+ spm cadence.\n"
-                        f"3. Cool-Down: 2.0 – 2.5 mi easy flush jog at 9:00–9:30/mi back to base."
+                        f"1. Warm-Up: 2.0 – 2.5 mi progressive easy jog down to the flat path (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n"
+                        f"2. Continuous Tempo: {quality_spec}. Zero recovery stops—lock into an even, rhythmic threshold cruise with relaxed shoulders and 180+ spm cadence.\n"
+                        f"3. Cool-Down: 2.0 – 2.5 mi easy flush (9:00–9:30/mi on the flat path, then surrender pace on the final climb home to keep HR < 142 bpm)."
                     )
                 elif 'strides' in d_desc.lower() or 'surges' in d_desc.lower():
                     base_miles = round(miles - 0.6, 1)
