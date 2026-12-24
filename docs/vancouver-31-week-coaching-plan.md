@@ -646,8 +646,8 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | **Mon** ✅ | 0 mi | **LIFT ONLY** | Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength • Gym (16:13) | Rest / Strength | Avg 71 bpm (<130 bpm) | 🏋️ Bi-Weekly Heavy Leg Strength • Grade A+ |
 | **Tue** 👉 | **8 mi** | **RUN ONLY** | Cruise Intervals *(Next Up)* | Warm/Cool: 8:40–9:10/mi • Threshold: 7:00–7:10/mi (Zone 4) | Zone 4 (158–164 bpm) • Recovery: < 140 bpm | None (RUN ONLY — ZERO LIFTING) |
 | **Tue** | **8 mi** | **RUN ONLY** | Cruise Intervals | Intervals: 7:00 – 7:10 / mi | Recovery: 9:00 / mi | Zone 4 Threshold (158 – 164 bpm) | None |
-| **Wed** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
-| **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
+| **Wed** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
+| **Thu** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Fri** | **6 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
 | **Sat** | **14 mi** | **RUN ONLY** | Long Run | 8:40 – 9:15 / mi | Zone 2 (138 – 146 bpm) | None |
 | **Sun** | **5 mi** | **RUN ONLY** | Recovery | 9:15 – 9:45 / mi | Zone 1 (< 135 bpm) | None |
@@ -699,13 +699,12 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
     - *Recovery after Rep 1*: 1:46 (0.16 mi) | HR floor: **146.0 bpm** (-16.0 bpm drop)
     - *Recovery after Rep 2*: 2:06 (0.17 mi) | HR floor: **146.0 bpm** (-21.0 bpm drop)
     - *Recovery after Rep 3*: 1:43 (0.15 mi) | HR floor: **149.0 bpm** (-18.0 bpm drop)
-- **Wednesday (9.0 mi • Aerobic Base)**:
+- **Wednesday (0 mi • Rest from Running • Upper Body & Core Strength)**:
+  - *Strategic Purpose*: Neuromuscular maintenance and upper-body strength without taxing running legs.
+  - *Running Prescription*: Non-running day: Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading ensures legs stay fresh for Thursday's 9-mile aerobic base run, Friday's shakeout, and Saturday's 14-mile long run. Zero running.
+- **Thursday (9.0 mi • Aerobic Base)**:
   - *Strategic Purpose*: Mitochondrial density, capillary bed expansion, and fatigue resistance.
-  - *Running Prescription*: Midweek double-digit aerobic anchor: 9mi (aerobic base). Crucial stamina builder for Vancouver's undulating profile.
-- **Thursday (0 mi • Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength)**:
-  - *Strategic Purpose*: Targeted neuromuscular recruitment and eccentric resilience without running impact.
-  - *Running Prescription*: Non-running day: Bi-Weekly Heavy Resistance Leg Strength. Low reps (3-5), heavy weight, explosive intent. Trap Bar Deadlifts, Bulgarian Split Squats, Heavy Calf Raises, Box Jumps. Zero running today ensures complete energy for neuromuscular recruitment without fatigue. Friday is an easy recovery run to flush legs before Saturday.
-  - *Strength Prescription*: Trap Bar Deadlift (3x5 @ 75-80%), Bulgarian Split Squats (3x6/leg with dumbbells), Standing Heavy Calf Raises (3x10), Box Jumps (3x5 explosive). Leave 2-3 RIR (never to failure!).
+  - *Running Prescription*: Midweek aerobic anchor: 9mi (aerobic base). Crucial stamina builder for Vancouver's undulating profile. Zero lifting today.
 - **Friday (6.0 mi • Easy Pre-Long Run Shakeout)**:
   - *Strategic Purpose*: Gentle active recovery shakeout on fresh legs, priming for Saturday long run anchor.
   - *Running Prescription*: Relaxed conversational recovery run on flat terrain. Relaxed conversational recovery run on flat terrain. Promotes light capillary circulation, activates motor pathways, and leaves legs 100% fresh for tomorrow's anchor. ZERO lifting.
@@ -926,8 +925,8 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🧘 Core & Pelvic Hip Stability | Rest / Mobility | Rest (< 100 bpm) | 🧘 Core & Pelvic Hip Stability (No Running) |
 | **Tue** | **8 mi** | **RUN ONLY** | Easy + Strides | Base: 8:35–9:05/mi | Strides: 20s (~100m) @ 5:30–5:50/mi | Zone 2 (136–144 bpm) | Walk-back 45–60s to <125 bpm | None |
-| **Wed** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
-| **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
+| **Wed** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
+| **Thu** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Fri** | **7 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
 | **Sat** | **15 mi** | **RUN ONLY** | Long Run | 8:40 – 9:15 / mi | Zone 2 (138 – 146 bpm) | None |
 | **Sun** | **5 mi** | **RUN ONLY** | Recovery | 9:15 – 9:45 / mi | Zone 1 (< 135 bpm) | None |
@@ -971,15 +970,15 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 > **Anchor Long Run**: 14 miles easy aerobic (Holiday week)  
 > **Midweek Quality Session**: 8 miles total: 3 x 1.5 miles @ 7:10/mi (90s rest)  
 > **Milestone / Proxy Checkpoint**: Consolidation check: maintaining rhythm through holidays.  
-> **Structure**: `Mon: Rest (Legs 1/2w) | Tue: 8mi (Tempo Intervals) | Wed: 9mi (Aerobic Base) | Thu: Rest (Upper Body) | Fri: 6mi (Easy Pre-Long Run Shakeout) | Sat: 14mi (Long Run) | Sun: 5mi (Recovery)`  
+> **Structure**: `Mon: Rest (Legs 1/2w) | Tue: 8mi (Tempo Intervals) | Wed: Rest (Upper Body) | Thu: 9mi (Aerobic Base) | Fri: 6mi (Easy Pre-Long Run Shakeout) | Sat: 14mi (Long Run) | Sun: 5mi (Recovery)`  
 > **Arithmetic Breakdown**: `8 + 9 + 6 + 14 + 5 = 42 mi`
 
 | Day | Miles | Activity Focus | Workout Name | Prescribed Pace | Target Heart Rate | Strength / Lifting Assignment |
 | :--- | :---: | :--- | :--- | :--- | :--- | :--- |
 | **Mon** | 0 mi | **LIFT ONLY** | Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength | Rest / Mobility | Rest (< 100 bpm) | 🏋️ Bi-Weekly Heavy Leg Strength (No Running) |
 | **Tue** | **8 mi** | **RUN ONLY** | Tempo Intervals | Intervals: 7:00 – 7:10 / mi | Recovery: 9:00 / mi | Zone 4 Threshold (158 – 164 bpm) | None |
-| **Wed** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
-| **Thu** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
+| **Wed** | 0 mi | **LIFT ONLY** | Rest from Running • Upper Body & Core Strength | Rest / Strength | Rest / Gym (< 130 bpm) | Upper Body & Core Strength (No Running) |
+| **Thu** | **9 mi** | **RUN ONLY** | Aerobic Base | 8:30 – 8:55 / mi | Zone 2 Aerobic Base (136 – 145 bpm) | None |
 | **Fri** | **6 mi** | **RUN ONLY** | Easy Pre-Long Run Shakeout | 9:00 – 9:30 / mi | Zone 1 / Low Zone 2 (< 138 bpm) | None |
 | **Sat** | **14 mi** | **RUN ONLY** | Long Run | 8:40 – 9:15 / mi | Zone 2 (138 – 146 bpm) | None |
 | **Sun** | **5 mi** | **RUN ONLY** | Recovery | 9:15 – 9:45 / mi | Zone 1 (< 135 bpm) | None |
@@ -996,13 +995,12 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 - **Tuesday (8.0 mi • Tempo Intervals)**:
   - *Strategic Purpose*: Lactate threshold velocity expansion and clearance rate.
   - *Running Prescription*: Quality catalyst session: 8mi (tempo intervals). Maintain relaxed shoulders and snappy cadence (180 spm).
-- **Wednesday (9.0 mi • Aerobic Base)**:
+- **Wednesday (0 mi • Rest from Running • Upper Body & Core Strength)**:
+  - *Strategic Purpose*: Neuromuscular maintenance and upper-body strength without taxing running legs.
+  - *Running Prescription*: Non-running day: Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading ensures legs stay fresh for Thursday's 9-mile aerobic base run, Friday's shakeout, and Saturday's 14-mile long run. Zero running.
+- **Thursday (9.0 mi • Aerobic Base)**:
   - *Strategic Purpose*: Mitochondrial density, capillary bed expansion, and fatigue resistance.
-  - *Running Prescription*: Midweek double-digit aerobic anchor: 9mi (aerobic base). Crucial stamina builder for Vancouver's undulating profile.
-- **Thursday (0 mi • Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength)**:
-  - *Strategic Purpose*: Targeted neuromuscular recruitment and eccentric resilience without running impact.
-  - *Running Prescription*: Non-running day: Bi-Weekly Heavy Resistance Leg Strength. Low reps (3-5), heavy weight, explosive intent. Trap Bar Deadlifts, Bulgarian Split Squats, Heavy Calf Raises, Box Jumps. Zero running today ensures complete energy for neuromuscular recruitment without fatigue. Friday is an easy recovery run to flush legs before Saturday.
-  - *Strength Prescription*: Trap Bar Deadlift (3x5 @ 75-80%), Bulgarian Split Squats (3x6/leg with dumbbells), Standing Heavy Calf Raises (3x10), Box Jumps (3x5 explosive). Leave 2-3 RIR (never to failure!).
+  - *Running Prescription*: Midweek aerobic anchor: 9mi (aerobic base). Crucial stamina builder for Vancouver's undulating profile. Zero lifting today.
 - **Friday (6.0 mi • Easy Pre-Long Run Shakeout)**:
   - *Strategic Purpose*: Gentle active recovery shakeout on fresh legs, priming for Saturday long run anchor.
   - *Running Prescription*: Relaxed conversational recovery run on flat terrain. Relaxed conversational recovery run on flat terrain. Promotes light capillary circulation, activates motor pathways, and leaves legs 100% fresh for tomorrow's anchor. ZERO lifting.

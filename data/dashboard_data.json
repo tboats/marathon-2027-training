@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22T18:36:06.234247",
+    "generated_at": "2026-12-23T17:44:34.361604",
     "total_historical_runs": 447,
     "dataset_date_range": "2025-03-02 to 2026-12-23",
     "current_date": "2026-09-27",
@@ -3729,7 +3729,7 @@
       "target_miles": 42,
       "long_run": "14 miles easy aerobic (Holiday week)",
       "midweek_key": "8 miles total: 3 x 1.5 miles @ 7:10/mi (90s rest)",
-      "structure": "Mon: Rest (Legs 1/2w) | Tue: 8mi (Tempo Intervals) | Wed: 9mi (Aerobic Base) | Thu: Rest (Upper Body) | Fri: 6mi (Easy Pre-Long Run Shakeout) | Sat: 14mi (Long Run) | Sun: 5mi (Recovery)",
+      "structure": "Mon: Rest (Legs 1/2w) | Tue: 8mi (Tempo Intervals) | Wed: Rest (Upper Body) | Thu: 9mi (Aerobic Base) | Fri: 6mi (Easy) | Sat: 14mi (Long Run) | Sun: 5mi (Recovery)",
       "breakdown": "8 + 9 + 6 + 14 + 5 = 42 mi",
       "proxy_checkpoint": "Consolidation check: maintaining rhythm through holidays.",
       "daily_details": [
@@ -3760,36 +3760,36 @@
         {
           "day": "Wed",
           "day_full": "Wednesday",
-          "miles": 9.0,
-          "workout": "Aerobic Base",
-          "pace": "8:30 \u2013 8:55 / mi continuous",
-          "hr_zone": "Zone 2 Aerobic Base (136 \u2013 145 bpm strict ceiling)",
-          "purpose": "Mitochondrial density, capillary bed expansion, and fatigue resistance.",
-          "description": "1. First 2 Miles: Settle into continuous Zone 2 at 8:45\u20138:55/mi (HR 136\u2013140 bpm).\n2. Main Miles: Cruise at 8:30\u20138:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: 9mi (aerobic base).",
-          "lifting_type": null,
-          "lifting_exercises": null
-        },
-        {
-          "day": "Thu",
-          "day_full": "Thursday",
           "miles": 0,
           "workout": "Rest from Running \u2022 Upper Body & Core Strength",
           "pace": "Rest / Strength",
           "hr_zone": "Rest / Gym (< 130 bpm)",
           "purpose": "Upper body muscular endurance and core stability without leg fatigue.",
-          "description": "Non-running day: Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading ensures legs stay 100% fresh for Friday shakeout and Saturday long run anchor. Zero running.",
+          "description": "Non-running day (swapped with Thursday): Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading keeps legs fresh for Thursday 9-miler, Friday shakeout, and Saturday long run.",
           "lifting_type": "Upper Body & Core Strength (No Running)",
           "lifting_exercises": "Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). No heavy leg loading."
+        },
+        {
+          "day": "Thu",
+          "day_full": "Thursday",
+          "miles": 9.0,
+          "workout": "Aerobic Base",
+          "pace": "8:30 \u2013 8:55 / mi continuous",
+          "hr_zone": "Zone 2 Aerobic Base (136 \u2013 145 bpm strict ceiling)",
+          "purpose": "Mitochondrial density, capillary bed expansion, and fatigue resistance.",
+          "description": "1. First 2 Miles: Settle into continuous Zone 2 at 8:45\u20138:55/mi (HR 136\u2013140 bpm).\n2. Main Miles: Cruise at 8:30\u20138:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n3. Final Climb Home: Surrender pace on the climb back home to keep HR < 145 bpm. (Swapped from Wednesday; RUN ONLY \u2014 ZERO LIFTING).",
+          "lifting_type": null,
+          "lifting_exercises": null
         },
         {
           "day": "Fri",
           "day_full": "Friday",
           "miles": 6.0,
-          "workout": "Easy Pre-Long Run Shakeout",
+          "workout": "Easy",
           "pace": "9:00 \u2013 9:30 / mi continuous",
-          "hr_zone": "Zone 1 / Low Zone 2 (< 138 bpm)",
-          "purpose": "Gentle active recovery shakeout on fresh legs, priming for Saturday long run anchor.",
-          "description": "Relaxed conversational recovery run on flat terrain. Promotes light capillary circulation, activates motor pathways, and leaves legs 100% fresh for tomorrow anchor. ZERO lifting.",
+          "hr_zone": "Zone 1 / Low Zone 2 (< 138 bpm ceiling, avg ~130 bpm)",
+          "purpose": "Capillary flushing and neuromuscular priming for Saturday's anchor.",
+          "description": "1. Route: Choose flat terrain (avoid heavy hill climbs).\n2. Effort: Relaxed conversational recovery run: 6mi (easy). Keep stride light and cadence snappy (175\u2013180 spm).\n3. Heart Rate: Strictly under 138 bpm. ZERO lifting today \u2014 preserve 100% of leg glycogen for Saturday.",
           "lifting_type": null,
           "lifting_exercises": null
         },
@@ -14996,13 +14996,14 @@
       "next_workout": {
         "day": "Wednesday",
         "date": "2026-12-23",
-        "miles": 9.0,
-        "workout": "Aerobic Base",
-        "target_pace": "8:30 \u2013 8:55 / mi continuous",
-        "target_hr": "Zone 2 Aerobic Base (136 \u2013 145 bpm strict ceiling)",
-        "purpose": "Mitochondrial density, capillary bed expansion, and fatigue resistance.",
-        "description": "1. First 2 Miles: Settle into continuous Zone 2 at 8:45\u20138:55/mi (HR 136\u2013140 bpm).\n2. Main Miles: Cruise at 8:30\u20138:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: 9mi (aerobic base).",
-        "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+        "miles": 0,
+        "workout": "Rest from Running \u2022 Upper Body & Core Strength",
+        "target_pace": "Rest / Strength",
+        "target_hr": "Rest / Gym (< 130 bpm)",
+        "purpose": "Upper body muscular endurance and core stability without leg fatigue.",
+        "description": "Non-running day (swapped with Thursday): Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading keeps legs fresh for Thursday 9-miler, Friday shakeout, and Saturday long run.",
+        "lifting_rule": "Upper Body & Core Strength (No Running)",
+        "lifting_exercises": "Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). No heavy leg loading."
       }
     },
     {

@@ -172,7 +172,7 @@ def get_vancouver_weekly_plan():
             'week': 13, 'phase': 3, 'dates': 'Dec 21 - Dec 27', 'target_miles': 42,
             'long_run': '14 miles easy aerobic (Holiday week)',
             'midweek_key': '8 miles total: 3 x 1.5 miles @ 7:10/mi (90s rest)',
-            'structure': 'Mon: Rest | Tue: 8mi (tempo intervals) | Wed: 9mi (aerobic base) | Thu: 6mi (easy) | Fri: Rest | Sat: 14mi (Long Run) | Sun: 5mi (recovery)',
+            'structure': 'Mon: Rest | Tue: 8mi (tempo intervals) | Wed: Rest (Upper Body) | Thu: 9mi (aerobic base) | Fri: 6mi (easy) | Sat: 14mi (Long Run) | Sun: 5mi (recovery)',
             'breakdown': '8 + 9 + 6 + 14 + 5 = 42 mi',
             'proxy_checkpoint': 'Consolidation check: maintaining rhythm through holidays.'
         },
@@ -628,6 +628,32 @@ def get_vancouver_daily_details(week_num, week_dict):
                     '1. Early Start: Run before heading to the airport (6–9 mi flexible; 7.0 mi target).\n'
                     '2. HR Control: Keep effort steady in Zone 2 (< 145 bpm) in Maui humidity.\n'
                     '3. Travel Prep: Hydrate with electrolytes before the flight back to Seattle.'
+                )
+
+    elif week_num == 13:
+        # Swapped Wed (12/23) and Thu (12/24): Lift on Wed, 9mi Aerobic Base on Thu
+        for d in enriched:
+            if d['day'] == 'Wed':
+                d['miles'] = 0
+                d['lifting_type'] = 'Upper Body & Core Strength (No Running)'
+                d['lifting_exercises'] = 'Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). No heavy leg loading.'
+                d['workout'] = 'Rest from Running • Upper Body & Core Strength'
+                d['pace'] = 'Rest / Strength'
+                d['hr_zone'] = 'Rest / Gym (< 130 bpm)'
+                d['purpose'] = 'Upper body muscular endurance and core stability without leg fatigue.'
+                d['description'] = 'Non-running day (swapped with Thursday): Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading keeps legs fresh for Thursday 9-miler, Friday shakeout, and Saturday long run.'
+            elif d['day'] == 'Thu':
+                d['miles'] = 9.0
+                d['lifting_type'] = None
+                d['lifting_exercises'] = None
+                d['workout'] = 'Aerobic Base'
+                d['pace'] = '8:30 – 8:55 / mi continuous'
+                d['hr_zone'] = 'Zone 2 Aerobic Base (136 – 145 bpm strict ceiling)'
+                d['purpose'] = 'Mitochondrial density, capillary bed expansion, and fatigue resistance.'
+                d['description'] = (
+                    '1. First 2 Miles: Settle into continuous Zone 2 at 8:45–8:55/mi (HR 136–140 bpm).\n'
+                    '2. Main Miles: Cruise at 8:30–8:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n'
+                    '3. Final Climb Home: Surrender pace on the climb back home to keep HR < 145 bpm. (Swapped from Wednesday; RUN ONLY — ZERO LIFTING).'
                 )
 
     return enriched

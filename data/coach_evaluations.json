@@ -201,13 +201,14 @@
     "next_workout": {
       "day": "Wednesday",
       "date": "2026-12-23",
-      "miles": 9.0,
-      "workout": "Aerobic Base",
-      "target_pace": "8:30 \u2013 8:55 / mi continuous",
-      "target_hr": "Zone 2 Aerobic Base (136 \u2013 145 bpm strict ceiling)",
-      "purpose": "Mitochondrial density, capillary bed expansion, and fatigue resistance.",
-      "description": "1. First 2 Miles: Settle into continuous Zone 2 at 8:45\u20138:55/mi (HR 136\u2013140 bpm).\n2. Main Miles: Cruise at 8:30\u20138:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: 9mi (aerobic base).",
-      "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+      "miles": 0,
+      "workout": "Rest from Running \u2022 Upper Body & Core Strength",
+      "target_pace": "Rest / Strength",
+      "target_hr": "Rest / Gym (< 130 bpm)",
+      "purpose": "Upper body muscular endurance and core stability without leg fatigue.",
+      "description": "Non-running day (swapped with Thursday): Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading keeps legs fresh for Thursday 9-miler, Friday shakeout, and Saturday long run.",
+      "lifting_rule": "Upper Body & Core Strength (No Running)",
+      "lifting_exercises": "Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). No heavy leg loading."
     }
   },
   {
