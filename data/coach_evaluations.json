@@ -1,5 +1,70 @@
 [
   {
+    "evaluation_id": "2026-12-25_25504617375",
+    "activity_id": 25504617375,
+    "date": "2026-12-25",
+    "activity_name": "Seattle Running",
+    "race_plan": "vancouver",
+    "week_num": 13,
+    "day_of_week": "Fri",
+    "day_full": "Friday",
+    "prescribed": {
+      "miles": 6.0,
+      "workout": "Easy",
+      "target_pace": "9:00 \u2013 9:30 / mi continuous",
+      "target_hr": "Zone 1 / Low Zone 2 (< 138 bpm ceiling, avg ~130 bpm)",
+      "lifting": "None (Running Only)"
+    },
+    "actual": {
+      "miles": 6.11,
+      "duration_formatted": "58:25",
+      "duration_seconds": 3505.4,
+      "pace_raw": "9:33 / mi",
+      "pace_gap": "9:17 / mi",
+      "avg_hr": 130.0,
+      "max_hr": 141.0,
+      "avg_cadence": 172.8,
+      "max_cadence": 212.0,
+      "elevation_gain_ft": 308.4,
+      "elevation_loss_ft": 318.2,
+      "aerobic_te": 3.200000047683716,
+      "anaerobic_te": 0.0,
+      "ground_contact_time_ms": 261.3,
+      "strides_gct_ms": 261.3,
+      "vertical_ratio_pct": 8.71,
+      "strides_vr_pct": 8.71,
+      "avg_power_w": 309.0,
+      "max_power_w": 473.0
+    },
+    "scorecard": {
+      "grade": "A+",
+      "distance_adherence_pct": 101.9,
+      "pace_adherence": "Raw 9:33 / mi | Grade-Adjusted 9:17 / mi",
+      "hr_compliance": "Avg HR 130 bpm (Zone 2 compliant)",
+      "strides_count": 1,
+      "strides_peak_pace": "N/A"
+    },
+    "executive_summary": "Evaluation for Week 13 Friday: 6.11 miles at 9:33 / mi (GAP: 9:17 / mi) with an average heart rate of 130 bpm (Grade: A+).",
+    "key_takeaways": [
+      "Adherence: Completed 6.11 mi vs 6.0 mi prescribed (101.9% volume precision).",
+      "Metabolic Control: Averaged 130 bpm heart rate (workout ceiling: 146 bpm).",
+      "Topography Management: Handled +308 ft of climb with appropriate effort modulation.",
+      "\u2728 Perfect Disciplined Execution: Zero pacing, HR, or distance deductions."
+    ],
+    "intervals_breakdown": null,
+    "next_workout": {
+      "day": "Saturday",
+      "date": "2026-12-26",
+      "miles": 14.0,
+      "workout": "Long Run",
+      "target_pace": "8:40 \u2013 9:15 / mi continuous",
+      "target_hr": "Zone 2 (138 \u2013 146 bpm strict ceiling)",
+      "purpose": "Long aerobic endurance and fat oxidation.",
+      "description": "1. Miles 0.0 \u2013 2.0: Warm-in cruise at 9:00\u20139:15/mi (Low Zone 2: 136\u2013140 bpm).\n2. Main Miles: Settle into 8:40\u20138:55/mi (Zone 2: 140\u2013146 bpm). Cap HR strictly at 146 bpm on hills.\n3. Final Miles: Maintain relaxed shoulders and upright posture through completion. 14mi (Long Run). \ud83e\udd63 FUELING: Pre-run carbs 45-60 min before (toast/banana + espresso); 1 gel every 40-45 mins with water to train gut.",
+      "lifting_rule": "RUN ONLY \u2014 ZERO LIFTING"
+    }
+  },
+  {
     "evaluation_id": "2026-12-24_25496102228",
     "activity_id": 25496102228,
     "date": "2026-12-24",

@@ -131,15 +131,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 13 Active (Day 4 of 7 Complete)** • Phase 1: Aerobic Foundation  
-> **Campaign Mileage Logged**: **487.62 Miles** (88 workout(s) verified)  
-> **Most Recent Session**: Thursday, 2026-12-24 — **9.19 mi** • **Grade A+**  
-> **Up Next**: Friday, 2026-12-25 — **6.0 mi Easy** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 13 Active (Day 5 of 7 Complete)** • Phase 1: Aerobic Foundation  
+> **Campaign Mileage Logged**: **493.73 Miles** (89 workout(s) verified)  
+> **Most Recent Session**: Friday, 2026-12-25 — **6.11 mi** • **Grade A+**  
+> **Up Next**: Saturday, 2026-12-26 — **14.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-25** | Fri | Week 13: Easy | 6.0 mi | **6.11 mi** | 9:33 / mi | **9:17 / mi** | 130 / 141.0 bpm | 172.8 spm | +308 ft | 130 bpm HR; 1 strides down to N/A; +308ft climb. | **A+** |
 | **2026-12-24** | Thu | Week 13: Aerobic Base | 9.0 mi | **9.19 mi** | 8:57 / mi | **8:46 / mi** | 138 / 151.0 bpm | 177.1 spm | +430 ft | 138 bpm HR; 1 strides down to N/A; +430ft climb. | **A+** |
 | **2026-12-23** | Wed | Week 13: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 77 / 123.0 bpm | N/A | 0 ft | Upper body & core (15:08): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 123.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-22** | Tue | Week 13: Tempo Intervals | 8.0 mi | **8.02 mi** | 8:28 / mi | **8:19 / mi** | 147 / 167.0 bpm | 178.3 spm | +315 ft | 147 bpm HR; 3 strides down to N/A; +315ft climb. | **A+** |
