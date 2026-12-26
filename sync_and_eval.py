@@ -87,15 +87,26 @@ def update_coaching_plan_doc(evals):
         day_map = {'Mon': 1, 'Tue': 2, 'Wed': 3, 'Thu': 4, 'Fri': 5, 'Sat': 6, 'Sun': 7}
         day_num = day_map.get(latest.get("day_of_week", "Mon"), 1)
         w_num = latest.get("week_num", 1)
+        phase_names = {
+            1: "Phase 1: Aerobic Foundation & Hill Durability",
+            2: "Phase 2: Aerobic Base Expansion & Turnover",
+            3: "Phase 3: Lactate Threshold & Cruise Intervals",
+            4: "Phase 4: Marathon-Specific MP & Half Marathon",
+            5: "Phase 5: Peak Volume & Vancouver Simulation",
+            6: "Phase 6: Sharpening, 3-Week Taper & Race Day",
+        }
+        p_num = 1 if w_num <= 6 else (2 if w_num <= 12 else (3 if w_num <= 18 else (4 if w_num <= 24 else (5 if w_num <= 28 else 6))))
+        phase_label = phase_names[p_num]
         if day_num == 7:
-            status_line = f"> **Current Campaign Status**: **Week {w_num} Complete (7 of 7 Days Complete • 100% Archived) — Advancing to Week {w_num + 1}** • Phase 1: Aerobic Foundation  "
+            status_line = f"> **Current Campaign Status**: **Week {w_num} Complete (7 of 7 Days Complete • 100% Archived) — Advancing to Week {w_num + 1}** • {phase_label}  "
         else:
-            status_line = f"> **Current Campaign Status**: **Week {w_num} Active (Day {day_num} of 7 Complete)** • Phase 1: Aerobic Foundation  "
+            status_line = f"> **Current Campaign Status**: **Week {w_num} Active (Day {day_num} of 7 Complete)** • {phase_label}  "
 
         if act.get("miles", 0) > 0:
             session_line = f"> **Most Recent Session**: {latest.get('day_full')}, {latest.get('date')} — **{act.get('miles', 0):.2f} mi** • **Grade {score.get('grade', 'A+')}**  "
         else:
-            session_line = f"> **Most Recent Session**: {latest.get('day_full')}, {latest.get('date')} — **🏋️ Heavy Leg Strength Routine ({act.get('duration_formatted')})** • **Grade {score.get('grade', 'A+')}**  "
+            wo_label = pres.get("workout", "Strength Session")
+            session_line = f"> **Most Recent Session**: {latest.get('day_full')}, {latest.get('date')} — **{wo_label} ({act.get('duration_formatted')})** • **Grade {score.get('grade', 'A+')}**  "
 
         log_md = f"""<!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
@@ -129,8 +140,10 @@ def update_coaching_plan_doc(evals):
                 wo_name = ep.get("workout", "")
                 if "Upper Body" in wo_name:
                     notes = f"Upper body & core ({ea.get('duration_formatted')}): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR {max_hr_val} bpm (<130 bpm cap). Zero running."
+                elif "Core & Pelvic" in wo_name or "Stability" in wo_name:
+                    notes = f"Core & pelvic hip stability ({ea.get('duration_formatted')}): Copenhagen planks, side planks, single-leg RDLs, glute bridges. Max HR {max_hr_val} bpm (<130 bpm cap). Zero running."
                 else:
-                    notes = f"Heavy legs ({ea.get('duration_formatted')}): Bulgarian split squats, step ups, RDLs, calf raises. Max HR {max_hr_val} bpm (<130 bpm cap). Zero running."
+                    notes = f"Heavy legs ({ea.get('duration_formatted')}): Trap bar deadlifts, split squats, RDLs, calf raises. Max HR {max_hr_val} bpm (<130 bpm cap). Zero running."
                 log_md += f"| **{e.get('date')}** | {e.get('day_of_week')} | Week {e.get('week_num')}: {ep.get('workout')} | {ep.get('miles', 0):.1f} mi | **0.0 mi (Strength)** | Gym | **Gym** | {avg_hr_val} / {max_hr_val} bpm | N/A | 0 ft | {notes} | **{es.get('grade')}** |\n"
 
         log_md += "<!-- END_ACTIVE_WORKOUT_LOG -->\n\n---\n\n"
@@ -205,9 +218,16 @@ def update_coaching_plan_doc(evals):
                 else:
                     day_pattern = rf"- \*\*{dow} \(0(?:\\.0)? mi • Rest from Running • [^)]+\)\*\*:"
                     if f"Actual Execution ({date_val})" not in week_block and re.search(day_pattern, week_block):
-                        day_replacement = f"""- **{dow} (0 mi • Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength)** — ✅ **COMPLETED (Grade {grade_val})**:
-  - *Actual Execution ({date_val})*: **{ea.get('duration_formatted')}** dedicated heavy leg strength routine ({ea.get('total_sets', 13)} sets, {ea.get('total_reps', 152)} reps).
-  - *Exercises Executed*: Bulgarian split squats, step ups, Romanian deadlifts (RDLs), and heavy calf raises.
+                        wo_title = ep.get('workout', 'Rest from Running • Strength')
+                        if "Upper Body" in wo_title:
+                            ex_line = "Dumbbell press, pull-ups/lat pulldowns, cable rows, Pallof press, deadbugs (zero heavy leg loading)."
+                        elif "Core & Pelvic" in wo_title or "Stability" in wo_title:
+                            ex_line = "Copenhagen adductor planks, side planks, single-leg RDLs, banded glute bridges."
+                        else:
+                            ex_line = "Trap bar deadlifts, Bulgarian split squats, heavy calf raises, box jumps."
+                        day_replacement = f"""- **{dow} (0 mi • {wo_title})** — ✅ **COMPLETED (Grade {grade_val})**:
+  - *Actual Execution ({date_val})*: **{ea.get('duration_formatted')}** dedicated strength routine ({ea.get('total_sets', 13)} sets, {ea.get('total_reps', 152)} reps).
+  - *Exercises Executed*: {ex_line}
   - *Heart Rate & Zero-Double-Days Adherence*: Avg HR **{ea.get('avg_hr')} bpm** (Peak **{ea.get('max_hr')} bpm**, cleanly respecting the <130 bpm strength ceiling). Zero running logged.
   - *Training Stimulus*: Aerobic TE **{aerobic_te_val}** | Anaerobic TE **{anaerobic_te_val}** (pure neuromuscular stimulus with zero aerobic depletion)."""
                         new_week_block = re.sub(day_pattern, day_replacement, week_block, count=1)
@@ -500,9 +520,20 @@ def evaluate_run(activity, details=None, splits=None):
         elif avg_hr > hr_ceiling:
             deductions.append((f"Marginal HR drift: avg HR ({avg_hr:.0f} bpm) pressed right against/above workout ceiling ({hr_ceiling} bpm)", 0.5))
 
-    # 4. Quality Element Verification (e.g. strides on strides days)
+    # 4. Quality Element Verification (e.g. strides on strides days, MP blocks on MP long runs)
     if is_strides and strides_count < 3:
         deductions.append(("Missing strides: workout required neuromuscular turnover pickups but none were detected", 1.5))
+
+    is_mp_workout = any(k in prescribed_workout_title for k in ("mp", "dress rehearsal", "fast-finish", "progressive", "alternating", "simulation"))
+    if is_mp_workout and splits and "lapDTOs" in splits:
+        mp_miles = 0.0
+        for lap in splits["lapDTOs"]:
+            l_dist_mi = lap.get("distance", 0) / 1609.344
+            l_dur = lap.get("movingDuration") or lap.get("duration", 0)
+            if l_dist_mi >= 0.5 and l_dur > 0 and (l_dur / l_dist_mi) <= 465:  # <= 7:45/mi
+                mp_miles += l_dist_mi
+        if mp_miles < 1.5:
+            deductions.append(("Missing MP block: workout prescribed Marathon Pace miles (~7:26/mi) but < 1.5 mi were executed under 7:45/mi", 2.0))
 
     total_penalty = sum(d[1] for d in deductions)
 
@@ -671,6 +702,17 @@ def evaluate_strength(activity):
     ss = int(dur_s % 60)
     duration_formatted = f"{mm}:{ss:02d}"
 
+    wo_prescribed = day_prescribed.get("workout", "Rest from Running • Strength")
+    if "Upper Body" in wo_prescribed:
+        summary_type = "upper body & anti-extension core session (dumbbell press, pull-ups, cable rows, Pallof press, deadbugs)"
+        muscle_note = "Targeted Muscle Chains: Executed upper body push/pull and anti-extension core work with zero heavy leg loading to preserve running legs."
+    elif "Core & Pelvic" in wo_prescribed or "Stability" in wo_prescribed:
+        summary_type = "core & pelvic hip stability session (Copenhagen planks, side planks, single-leg RDLs, glute bridges)"
+        muscle_note = "Targeted Muscle Chains: Executed hip stability, adductor, and rotational core work to protect pelvis and IT bands with zero heavy leg soreness."
+    else:
+        summary_type = "heavy leg strength session (trap bar deadlifts, Bulgarian split squats, heavy calf raises, box jumps)"
+        muscle_note = "Targeted Muscle Chains: Executed low-rep heavy lower-body strength to build single-leg pelvis stability and eccentric resilience."
+
     eval_record = {
         "evaluation_id": f"{date_str}_{act_id}",
         "activity_id": act_id,
@@ -682,10 +724,10 @@ def evaluate_strength(activity):
         "day_full": datetime.strptime(date_str, "%Y-%m-%d").strftime("%A"),
         "prescribed": {
             "miles": 0.0,
-            "workout": day_prescribed.get("workout", "Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength"),
+            "workout": wo_prescribed,
             "target_pace": "Rest / Strength",
             "target_hr": "Rest / Gym (< 130 bpm)",
-            "lifting": day_prescribed.get("lifting_type") or "🏋️ Bi-Weekly Heavy Leg Strength (No Running)"
+            "lifting": day_prescribed.get("lifting_type") or "Strength (No Running)"
         },
         "actual": {
             "miles": 0.0,
@@ -718,11 +760,11 @@ def evaluate_strength(activity):
             "strides_count": 0,
             "strides_peak_pace": "N/A"
         },
-        "executive_summary": f"Flawless execution of Week {week_num} {datetime.strptime(date_str, '%Y-%m-%d').strftime('%A')}: {duration_formatted} heavy leg strength session (Bulgarian split squats, step ups, RDLs, calf raises). Zero running logged, strictly honoring the Zero-Double-Days mandate.",
+        "executive_summary": f"Flawless execution of Week {week_num} {datetime.strptime(date_str, '%Y-%m-%d').strftime('%A')}: {duration_formatted} {summary_type}. Zero running logged, strictly honoring the Zero-Double-Days mandate.",
         "key_takeaways": [
             "Zero-Double-Days Adherence: 100% compliant. Dedicated strength routine on scheduled non-running day.",
             f"Cardiovascular Discipline: Max HR capped at {max_hr if max_hr else 122} bpm (well below 130 bpm ceiling), ensuring pure neuromuscular loading without aerobic depletion.",
-            "Targeted Muscle Chains: Executed Bulgarian split squats, step ups, Romanian deadlifts (RDLs), and calf raises to build single-leg pelvis stability and eccentric resilience."
+            muscle_note
         ],
         "next_workout": next_workout_obj
     }

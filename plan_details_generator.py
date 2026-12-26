@@ -1427,75 +1427,117 @@ def apply_lifting_schedule(week_num, days, total_weeks=23):
         day_thu['purpose'] = 'Upper body muscular endurance and core stability without leg fatigue.'
 
     # 2. If Monday had miles > 0 (high-volume weeks), shift those miles so Monday is 100% non-running
+    # Never inflate Saturday long runs (cap long runs <= 20 mi / <= 3 hours)
     if day_mon and day_mon['miles'] > 0:
         extra = day_mon['miles']
         day_mon['miles'] = 0
         day_mon['pace'] = 'Rest / Strength'
         day_mon['hr_zone'] = 'Rest / Gym (< 130 bpm)'
-        day_mon['purpose'] = 'Targeted neuromuscular recruitment and single-leg pelvic resilience (120 hours before Saturday long run).'
-        if day_sat and extra >= 2:
-            day_sat['miles'] += 2
-            extra -= 2
-        if day_wed and extra >= 1:
-            day_wed['miles'] += 1
-            extra -= 1
-        if day_sun and extra >= 1:
-            day_sun['miles'] += extra
-            extra = 0
-        elif day_fri and extra > 0:
-            day_fri['miles'] += extra
+        day_mon['purpose'] = 'Upper body posture and core stability on fresh legs before Tuesday quality.'
+        for target_day in (day_wed, day_fri, day_sun, d_map.get('Tue')):
+            if target_day and extra >= 1:
+                target_day['miles'] += 1
+                extra -= 1
+        if extra > 0 and day_wed:
+            day_wed['miles'] += extra
             extra = 0
 
     taper_w1 = total_weeks - 2
     taper_w2 = total_weeks - 1
     race_week = total_weeks
 
+    # From Week 14 onward, move Heavy Leg Strength off Monday (pre-quality) to Thursday
+    # so Tuesday's Threshold/Interval session gets 100% fresh legs and Friday's shakeout flushes legs before Saturday.
+    swap_legs_to_thu = (total_weeks == 31 and week_num >= 14)
+
     for d in enriched:
         day_name = d.get('day')
 
-        # MONDAY: Lift Only (Legs 1/2w on Odd Weeks, Core & Pelvic on Even Weeks)
-        if day_name == 'Mon':
-            if week_num < taper_w1 and (week_num % 2 == 1):
-                d['lifting_type'] = '🏋️ Bi-Weekly Heavy Leg Strength (No Running)'
-                d['lifting_exercises'] = 'Trap Bar Deadlift (3x5 @ 75-80%), Bulgarian Split Squats or Step-Ups (3x6/leg with dumbbells), Standing Heavy Calf Raises (3x10), Box Jumps (3x5 explosive). Leave 2-3 RIR (never to failure!).'
-                d['workout'] = 'Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength'
-                d['description'] = 'Non-running day: Bi-Weekly Heavy Resistance Leg Strength. Low reps (3-5), heavy weight, explosive intent. Trap Bar Deadlifts, Split Squats / Step-Ups, Heavy Calf Raises, Box Jumps. Monday placement protects the Saturday long run with 120 hours of recovery. Tuesday hill surges act as a light dynamic flush.'
-            elif week_num < taper_w1 and (week_num % 2 == 0):
-                d['lifting_type'] = '🧘 Core & Pelvic Hip Stability (No Running)'
-                d['lifting_exercises'] = 'Copenhagen Adductor Planks (3x20s/side), Side Planks with Leg Lift (3x30s), Single-Leg RDLs (light dumbbell, 3x8/leg), Banded Glute Bridges (3x12). Zero heavy eccentric leg loading.'
-                d['workout'] = 'Rest from Running • 🧘 Core & Pelvic Hip Stability'
-                d['description'] = 'Non-running day: Hip stability, glute activation, and rotational core. Strengthens adductors and gluteus medius to stabilize pelvis and protect IT bands during high marathon mileage with zero heavy leg soreness.'
-            elif week_num == taper_w1:
-                d['lifting_type'] = '🏋️ Taper Leg Strength (50% Volume)'
-                d['lifting_exercises'] = 'Trap Bar Deadlift (2x4 light/moderate), Bodyweight Split Squats (2x5), Standing Calf Raises (2x8). High movement velocity, low fatigue.'
-                d['workout'] = 'Rest from Running • 🏋️ Taper Leg Strength (50% Volume)'
-                d['description'] = 'Non-running day: 50% cutback in lifting volume. Maintains neuromuscular snap while allowing deep muscle recovery.'
-            elif week_num == taper_w2:
-                d['lifting_type'] = '🧘 Light Core & Mobility'
-                d['lifting_exercises'] = 'Deadbugs, bird-dogs, thoracic mobility, gentle hip openers. No weights.'
-                d['workout'] = 'Rest from Running • 🧘 Light Core & Mobility'
-                d['description'] = 'Non-running day: Light core activation and mobility only. Zero weights.'
-            else:
-                d['lifting_type'] = None
-                d['lifting_exercises'] = 'Race week rest and mobility only.'
-                d['workout'] = 'Rest from Running • Race Week Rest & Mobility'
-                d['description'] = 'Full rest day. Light stretching, hydration, and carbo-loading. Zero lifting.'
+        if swap_legs_to_thu:
+            # MONDAY (W14+): Lift Only (Upper Body & Anti-Extension Core -> fresh legs for Tuesday quality)
+            if day_name == 'Mon':
+                if week_num < taper_w2:
+                    d['lifting_type'] = 'Upper Body & Core Strength (No Running)'
+                    d['lifting_exercises'] = 'Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). Rest 90–120s between sets. Zero heavy leg loading.'
+                    d['workout'] = 'Rest from Running • Upper Body & Core Strength'
+                    d['description'] = 'Non-running day: Upper Body Push/Pull + Anti-Extension Core. Placed on Monday so legs enter Tuesday quality workouts 100% fresh with zero DOMS. Zero running.'
+                elif week_num == taper_w2:
+                    d['lifting_type'] = '🧘 Light Core & Mobility'
+                    d['lifting_exercises'] = 'Deadbugs, bird-dogs, thoracic mobility, gentle hip openers. No weights.'
+                    d['workout'] = 'Rest from Running • 🧘 Light Core & Mobility'
+                    d['description'] = 'Non-running day: Light core activation and mobility only. Zero weights.'
+                else:
+                    d['lifting_type'] = None
+                    d['lifting_exercises'] = 'Race week rest and mobility only.'
+                    d['workout'] = 'Rest from Running • Race Week Rest & Mobility'
+                    d['description'] = 'Full rest day. Light stretching, hydration, and carbo-loading. Zero lifting.'
 
-        # THURSDAY: Lift Only (Upper Body & Core)
-        elif day_name == 'Thu':
-            if week_num < race_week:
-                d['lifting_type'] = 'Upper Body & Core Strength (No Running)'
-                d['lifting_exercises'] = 'Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). No heavy leg loading.'
-                d['workout'] = 'Rest from Running • Upper Body & Core Strength'
-                d['description'] = 'Non-running day: Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading ensures legs stay 100% fresh for Friday shakeout and Saturday long run anchor. Zero running.'
-            else:
-                d['lifting_type'] = None
-                d['lifting_exercises'] = 'Race week rest and mobility only.'
-                d['workout'] = 'Rest from Running • Pre-Race Rest & Mobility'
-                d['description'] = 'Full rest day. Light stretching, hydration, and carbo-loading. Zero lifting.'
+            # THURSDAY (W14+): Lift Only (Odd Weeks: Heavy Legs 1/2w; Even Weeks: Core & Pelvic Hip Stability)
+            elif day_name == 'Thu':
+                if week_num < taper_w1 and (week_num % 2 == 1):
+                    d['lifting_type'] = '🏋️ Bi-Weekly Heavy Leg Strength (No Running)'
+                    d['lifting_exercises'] = 'Trap Bar Deadlift (3x5 @ 75–80% 1RM), Bulgarian Split Squats or Step-Ups (3x5/leg), Standing Heavy Calf Raises (3x8–10), Box Jumps (3x5 explosive). Rest 2–3 min between sets (~30–35 min total); leave 2–3 RIR (never to failure!).'
+                    d['workout'] = 'Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength'
+                    d['description'] = 'Non-running day: True heavy-resistance lower-body strength (3–5 reps/set, 2–3 min rest between sets, ~30–35 min total—not a high-rep circuit). Placed on Thursday to protect Tuesday quality; Friday easy shakeout flushes legs before Saturday long run.'
+                elif week_num < taper_w1 and (week_num % 2 == 0):
+                    d['lifting_type'] = '🧘 Core & Pelvic Hip Stability (No Running)'
+                    d['lifting_exercises'] = 'Copenhagen Adductor Planks (3x20s/side), Side Planks with Leg Lift (3x30s), Single-Leg RDLs (light dumbbell, 3x8/leg), Banded Glute Bridges (3x12). Zero heavy eccentric leg loading.'
+                    d['workout'] = 'Rest from Running • 🧘 Core & Pelvic Hip Stability'
+                    d['description'] = 'Non-running day: Hip stability, glute activation, and rotational core. Stabilizes pelvis and protects IT bands with zero heavy leg soreness ahead of Saturday long run.'
+                elif week_num == taper_w1:
+                    d['lifting_type'] = '🏋️ Taper Leg Strength (50% Volume)'
+                    d['lifting_exercises'] = 'Trap Bar Deadlift (2x4 light/moderate, 2 min rest), Bodyweight Split Squats (2x5), Standing Calf Raises (2x8). High movement velocity, low fatigue.'
+                    d['workout'] = 'Rest from Running • 🏋️ Taper Leg Strength (50% Volume)'
+                    d['description'] = 'Non-running day: 50% cutback in lifting volume. Maintains neuromuscular snap while allowing deep muscle recovery.'
+                else:
+                    d['lifting_type'] = None
+                    d['lifting_exercises'] = 'Taper / race week rest and mobility only.'
+                    d['workout'] = 'Rest from Running • Pre-Race Rest & Mobility'
+                    d['description'] = 'Full rest day. Light stretching, hydration, and carbo-loading. Zero lifting.'
+        else:
+            # MONDAY (W1-13 / Legacy): Lift Only (Legs 1/2w on Odd Weeks, Core & Pelvic on Even Weeks)
+            if day_name == 'Mon':
+                if week_num < taper_w1 and (week_num % 2 == 1):
+                    d['lifting_type'] = '🏋️ Bi-Weekly Heavy Leg Strength (No Running)'
+                    d['lifting_exercises'] = 'Trap Bar Deadlift (3x5 @ 75-80%), Bulgarian Split Squats or Step-Ups (3x6/leg with dumbbells), Standing Heavy Calf Raises (3x10), Box Jumps (3x5 explosive). Leave 2-3 RIR (never to failure!).'
+                    d['workout'] = 'Rest from Running • 🏋️ Bi-Weekly Heavy Leg Strength'
+                    d['description'] = 'Non-running day: Bi-Weekly Heavy Resistance Leg Strength. Low reps (3-5), heavy weight, explosive intent. Trap Bar Deadlifts, Split Squats / Step-Ups, Heavy Calf Raises, Box Jumps. Monday placement protects the Saturday long run with 120 hours of recovery. Tuesday hill surges act as a light dynamic flush.'
+                elif week_num < taper_w1 and (week_num % 2 == 0):
+                    d['lifting_type'] = '🧘 Core & Pelvic Hip Stability (No Running)'
+                    d['lifting_exercises'] = 'Copenhagen Adductor Planks (3x20s/side), Side Planks with Leg Lift (3x30s), Single-Leg RDLs (light dumbbell, 3x8/leg), Banded Glute Bridges (3x12). Zero heavy eccentric leg loading.'
+                    d['workout'] = 'Rest from Running • 🧘 Core & Pelvic Hip Stability'
+                    d['description'] = 'Non-running day: Hip stability, glute activation, and rotational core. Strengthens adductors and gluteus medius to stabilize pelvis and protect IT bands during high marathon mileage with zero heavy leg soreness.'
+                elif week_num == taper_w1:
+                    d['lifting_type'] = '🏋️ Taper Leg Strength (50% Volume)'
+                    d['lifting_exercises'] = 'Trap Bar Deadlift (2x4 light/moderate), Bodyweight Split Squats (2x5), Standing Calf Raises (2x8). High movement velocity, low fatigue.'
+                    d['workout'] = 'Rest from Running • 🏋️ Taper Leg Strength (50% Volume)'
+                    d['description'] = 'Non-running day: 50% cutback in lifting volume. Maintains neuromuscular snap while allowing deep muscle recovery.'
+                elif week_num == taper_w2:
+                    d['lifting_type'] = '🧘 Light Core & Mobility'
+                    d['lifting_exercises'] = 'Deadbugs, bird-dogs, thoracic mobility, gentle hip openers. No weights.'
+                    d['workout'] = 'Rest from Running • 🧘 Light Core & Mobility'
+                    d['description'] = 'Non-running day: Light core activation and mobility only. Zero weights.'
+                else:
+                    d['lifting_type'] = None
+                    d['lifting_exercises'] = 'Race week rest and mobility only.'
+                    d['workout'] = 'Rest from Running • Race Week Rest & Mobility'
+                    d['description'] = 'Full rest day. Light stretching, hydration, and carbo-loading. Zero lifting.'
+
+            # THURSDAY (W1-13 / Legacy): Lift Only (Upper Body & Core)
+            elif day_name == 'Thu':
+                if week_num < race_week:
+                    d['lifting_type'] = 'Upper Body & Core Strength (No Running)'
+                    d['lifting_exercises'] = 'Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). No heavy leg loading.'
+                    d['workout'] = 'Rest from Running • Upper Body & Core Strength'
+                    d['description'] = 'Non-running day: Upper Body Push/Pull + Anti-Extension Core. Zero heavy leg loading ensures legs stay 100% fresh for Friday shakeout and Saturday long run anchor. Zero running.'
+                else:
+                    d['lifting_type'] = None
+                    d['lifting_exercises'] = 'Race week rest and mobility only.'
+                    d['workout'] = 'Rest from Running • Pre-Race Rest & Mobility'
+                    d['description'] = 'Full rest day. Light stretching, hydration, and carbo-loading. Zero lifting.'
 
         # WEDNESDAY: Run Only (Zero Lifting)
-        elif day_name == 'Wed':
+        if day_name == 'Wed':
             d['lifting_type'] = None
             d['lifting_exercises'] = None
             d['workout'] = d['workout'].split(' + ')[0].split(' • ')[0]

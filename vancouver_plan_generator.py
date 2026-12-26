@@ -193,11 +193,11 @@ def get_vancouver_weekly_plan():
             'proxy_checkpoint': 'Decoupling test on 17-miler (Target < 5.0%).'
         },
         {
-            'week': 16, 'phase': 3, 'dates': 'Jan 11 - Jan 17', 'target_miles': 44,
-            'long_run': '15 miles total: 10k Tune-Up Race (2.5mi warm + 6.2mi race + 6.3mi long cool)',
+            'week': 16, 'phase': 3, 'dates': 'Jan 11 - Jan 17', 'target_miles': 40,
+            'long_run': '11 miles total: 10k Tune-Up Race (2.5mi warm + 6.2mi race + 2.3mi easy cool)',
             'midweek_key': '6 miles easy + 4 x 20s (~100m) strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
-            'structure': 'Mon: Rest | Tue: 6mi (easy + strides) | Wed: 9mi (aerobic) | Thu: 6mi (easy) | Fri: Rest | Sat: 8mi (easy) | Sun: 15mi (10k Tune-up Race Day)',
-            'breakdown': '6 + 9 + 6 + 8 + 15 = 44 mi',
+            'structure': 'Mon: Rest | Tue: 6mi (easy + strides) | Wed: 9mi (aerobic) | Thu: 6mi (easy) | Fri: Rest | Sat: 8mi (easy) | Sun: 11mi (10k Tune-up Race Day)',
+            'breakdown': '6 + 9 + 6 + 8 + 11 = 40 mi',
             'proxy_checkpoint': 'Benchmark 2: 10k Race sub-43:00 (VDOT 49.0 confirmed!).'
         },
         {
@@ -211,93 +211,93 @@ def get_vancouver_weekly_plan():
         {
             'week': 18, 'phase': 3, 'dates': 'Jan 25 - Jan 31', 'target_miles': 52,
             'long_run': '16 miles with fast finish (final 4 miles @ 7:20/mi)',
-            'midweek_key': '10 miles total: 4 x 1.5 miles @ 6:58-7:02/mi (90s rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 10mi (T-intervals) | Wed: 10mi (aerobic) | Thu: 7mi (easy) | Fri: Rest | Sat: 16mi (Fast-Finish Long Run) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 10 + 10 + 7 + 16 + 5 = 52 mi',
-            'proxy_checkpoint': 'Fast-finish cardiac drift under cumulative fatigue.'
+            'midweek_key': '11 miles total: 4 x 1.5 miles @ 6:58-7:02/mi (90s rest)',
+            'structure': 'Mon: Rest | Tue: 11mi (T-intervals) | Wed: 11mi (aerobic) | Thu: 8mi (easy) | Fri: Rest | Sat: 16mi (Fast-Finish Long Run) | Sun: 6mi (recovery)',
+            'breakdown': '11 + 11 + 8 + 16 + 6 = 52 mi',
+            'proxy_checkpoint': 'Fast-finish cardiac drift under cumulative fatigue. End caloric deficit after this week.'
         },
 
         # Phase 4: Weeks 19-24 (Marathon-Specific MP Blocks & Half Marathon)
         {
             'week': 19, 'phase': 4, 'dates': 'Feb 01 - Feb 07', 'target_miles': 54,
-            'long_run': '17 miles with 6 miles @ Goal MP (7:26/mi)',
-            'midweek_key': '10 miles total: 9.4mi aerobic + 6 x 20s (~100m) turnover strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 10mi (aerobic + strides) | Wed: 11mi (aerobic base) | Thu: 7mi (easy) | Fri: Rest | Sat: 17mi (Long Run w/ 6mi MP) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 10 + 11 + 7 + 17 + 5 = 54 mi',
+            'long_run': '18 miles with 6 miles @ Goal MP (7:26/mi, miles 10–16)',
+            'midweek_key': '11 miles total: 10.4mi aerobic + 6 x 20s (~100m) turnover strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
+            'structure': 'Mon: Rest | Tue: 11mi (aerobic + strides) | Wed: 11mi (aerobic base) | Thu: 8mi (easy) | Fri: Rest | Sat: 18mi (Long Run w/ 6mi MP) | Sun: 6mi (recovery)',
+            'breakdown': '11 + 11 + 8 + 18 + 6 = 54 mi',
             'proxy_checkpoint': 'MP HR Convergence: verify HR < 156 bpm during 6mi @ 7:26.'
         },
         {
             'week': 20, 'phase': 4, 'dates': 'Feb 08 - Feb 14', 'target_miles': 48,
             'long_run': '15 miles easy (Down-week before Half Marathon peak)',
-            'midweek_key': '8 miles total: 4 x 1 mile @ 6:55-7:00/mi (75s rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 8mi (sharp intervals) | Wed: 10mi (aerobic) | Thu: 6mi (easy) | Fri: Rest | Sat: 15mi (Long Run) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 8 + 10 + 6 + 15 + 5 = 48 mi',
+            'midweek_key': '9 miles total: 4 x 1 mile @ 6:55-7:00/mi (75s rest)',
+            'structure': 'Mon: Rest | Tue: 9mi (sharp intervals) | Wed: 11mi (aerobic) | Thu: 7mi (easy) | Fri: Rest | Sat: 15mi (Long Run) | Sun: 6mi (recovery)',
+            'breakdown': '9 + 11 + 7 + 15 + 6 = 48 mi',
             'proxy_checkpoint': 'Muscular freshness check before Half Marathon test.'
         },
         {
             'week': 21, 'phase': 4, 'dates': 'Feb 15 - Feb 21', 'target_miles': 52,
             'long_run': '16 miles steady aerobic with 3 miles @ 7:20/mi finish',
-            'midweek_key': '10 miles total: 2 x 3 miles @ 7:10/mi (3 min rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 10mi (tempo workout) | Wed: 10mi (aerobic) | Thu: 7mi (easy) | Fri: Rest | Sat: 16mi (Progressive Long Run) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 10 + 10 + 7 + 16 + 5 = 52 mi',
+            'midweek_key': '11 miles total: 2 x 3 miles @ 7:10/mi (3 min rest)',
+            'structure': 'Mon: Rest | Tue: 11mi (tempo workout) | Wed: 11mi (aerobic) | Thu: 8mi (easy) | Fri: Rest | Sat: 16mi (Progressive Long Run) | Sun: 6mi (recovery)',
+            'breakdown': '11 + 11 + 8 + 16 + 6 = 52 mi',
             'proxy_checkpoint': 'Half Marathon race pacing rehearsal (7:05-7:08/mi pace feel).'
         },
         {
-            'week': 22, 'phase': 4, 'dates': 'Feb 22 - Feb 28', 'target_miles': 44,
-            'long_run': '18 miles total: Half Marathon Tune-Up Race (2mi warm + 13.1mi Race + 2.9mi cool)',
+            'week': 22, 'phase': 4, 'dates': 'Feb 22 - Feb 28', 'target_miles': 42,
+            'long_run': '16.5 miles total: Half Marathon Tune-Up Race (2mi warm + 13.1mi Race + 1.4mi easy cool)',
             'midweek_key': '8 miles total: 5 miles easy with 4 x 30s openers',
-            'structure': 'Mon: Rest | Tue: 8mi (easy) | Wed: 8mi (easy + strides) | Thu: 6mi (easy) | Fri: Rest | Sat: 4mi (shakeout) | Sun: 18mi (Half Marathon Race Day)',
-            'breakdown': '8 + 8 + 6 + 4 + 18 = 44 mi',
+            'structure': 'Mon: Rest | Tue: 8mi (easy) | Wed: 8mi (easy + strides) | Thu: 5.5mi (easy) | Fri: Rest | Sat: 4mi (shakeout) | Sun: 16.5mi (Half Marathon Race Day)',
+            'breakdown': '8 + 8 + 5.5 + 4 + 16.5 = 42 mi',
             'proxy_checkpoint': 'Benchmark 3 (CRITICAL): Sub-1:33:30 confirms sub-3:15 VDOT (50.5). ⚠️ NOTICE: Begin preparing to cycle off creatine at conclusion of Phase 4.'
         },
         {
             'week': 23, 'phase': 4, 'dates': 'Mar 01 - Mar 07', 'target_miles': 50,
             'long_run': '15 miles easy-to-steady recovery long run',
-            'midweek_key': '9 miles steady aerobic with rolling terrain',
-            'structure': 'Mon: 4mi (recovery) | Tue: 9mi (aerobic) | Wed: 10mi (aerobic base) | Thu: 7mi (easy) | Fri: Rest | Sat: 15mi (Long Run) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 9 + 10 + 7 + 15 + 5 = 50 mi',
+            'midweek_key': '10 miles steady aerobic with rolling terrain',
+            'structure': 'Mon: Rest | Tue: 10mi (aerobic) | Wed: 11mi (aerobic base) | Thu: 8mi (easy) | Fri: Rest | Sat: 15mi (Long Run) | Sun: 6mi (recovery)',
+            'breakdown': '10 + 11 + 8 + 15 + 6 = 50 mi',
             'proxy_checkpoint': 'Post-half marathon recovery. 🛑 CREATINE REMINDER 1: Cycle off creatine now (allows 6-8 weeks to shed 3-5 lbs of cellular water weight before Vancouver).'
         },
         {
             'week': 24, 'phase': 4, 'dates': 'Mar 08 - Mar 14', 'target_miles': 54,
-            'long_run': '17 miles with 7 miles @ Goal MP (7:26/mi)',
-            'midweek_key': '10 miles total: 4 x 1.5 miles @ 6:55-7:00/mi (90s rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 10mi (T-intervals) | Wed: 11mi (aerobic base) | Thu: 7mi (easy) | Fri: Rest | Sat: 17mi (Long Run w/ 7mi MP) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 10 + 11 + 7 + 17 + 5 = 54 mi',
-            'proxy_checkpoint': 'Transition into Peak Block: holding 7:26 for 7 continuous miles. 🛑 CREATINE REMINDER 2: Confirm zero creatine supplementation. Monitor hydration & electrolytes.'
+            'long_run': '18 miles with 8 miles @ Goal MP (7:26/mi, miles 8–16)',
+            'midweek_key': '11 miles total: 4 x 1.5 miles @ 6:55-7:00/mi (90s rest)',
+            'structure': 'Mon: Rest | Tue: 11mi (T-intervals) | Wed: 11mi (aerobic base) | Thu: 8mi (easy) | Fri: Rest | Sat: 18mi (Long Run w/ 8mi MP) | Sun: 6mi (recovery)',
+            'breakdown': '11 + 11 + 8 + 18 + 6 = 54 mi',
+            'proxy_checkpoint': 'Transition into Peak Block: holding 7:26 for 8 continuous miles. 🛑 CREATINE REMINDER 2: Confirm zero creatine supplementation. Monitor hydration & electrolytes.'
         },
 
         # Phase 5: Weeks 25-28 (Peak Volume & Vancouver Simulation)
         {
             'week': 25, 'phase': 5, 'dates': 'Mar 15 - Mar 21', 'target_miles': 56,
-            'long_run': '19 miles: Vancouver Dress Rehearsal (9mi easy + 8mi @ 7:26 MP + 2mi cool)',
-            'midweek_key': '10 miles total: 5 x 1 mile @ 6:58/mi (60s rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 10mi (T-intervals) | Wed: 11mi (aerobic) | Thu: 7mi (easy) | Fri: Rest | Sat: 19mi (Vancouver Dress Rehearsal) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 10 + 11 + 7 + 19 + 5 = 56 mi',
-            'proxy_checkpoint': 'Full race simulation: shoes, gels (every 35 min), sodium, HR < 155 bpm at MP. 🛑 CREATINE REMINDER 3: Water wash-out active. Expect scale weight drop of 3-5 lbs without muscle loss.'
+            'long_run': '20 miles: Vancouver Dress Rehearsal (8mi easy + 10mi @ 7:26 MP + 2mi cool)',
+            'midweek_key': '11 miles total: 5 x 1 mile @ 6:58/mi (60s rest)',
+            'structure': 'Mon: Rest | Tue: 11mi (T-intervals) | Wed: 11mi (aerobic) | Thu: 8mi (easy) | Fri: Rest | Sat: 20mi (Vancouver Dress Rehearsal) | Sun: 6mi (recovery)',
+            'breakdown': '11 + 11 + 8 + 20 + 6 = 56 mi',
+            'proxy_checkpoint': 'Full race simulation: shoes, gels (every 35 min), sodium, HR < 155 bpm across 10mi @ MP. 🛑 CREATINE REMINDER 3: Water wash-out active. Expect scale weight drop of 3-5 lbs without muscle loss.'
         },
         {
             'week': 26, 'phase': 5, 'dates': 'Mar 22 - Mar 28', 'target_miles': 52,
-            'long_run': '17 miles with alternating miles (1mi @ 8:15 / 1mi @ 7:20 MP)',
-            'midweek_key': '9 miles total: 5 miles easy + 6 x 100m strides',
-            'structure': 'Mon: 4mi (recovery) | Tue: 9mi (aerobic + strides) | Wed: 10mi (steady aerobic) | Thu: 7mi (easy) | Fri: Rest | Sat: 17mi (Alternating Long Run) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 9 + 10 + 7 + 17 + 5 = 52 mi',
+            'long_run': '17 miles with alternating miles (4mi easy + 4x[1mi @ 7:20 MP / 1mi @ 8:15] + 5mi easy/cool)',
+            'midweek_key': '10 miles total: 9.4mi easy + 6 x 20s (~100m) strides @ 5:30–5:50/mi (walk-back 45–60s to <125 bpm)',
+            'structure': 'Mon: Rest | Tue: 10mi (aerobic + strides) | Wed: 11mi (steady aerobic) | Thu: 8mi (easy) | Fri: Rest | Sat: 17mi (Alternating Long Run) | Sun: 6mi (recovery)',
+            'breakdown': '10 + 11 + 8 + 17 + 6 = 52 mi',
             'proxy_checkpoint': 'Lactate clearance under alternating pace surges.'
         },
         {
-            'week': 27, 'phase': 5, 'dates': 'Mar 29 - Apr 04', 'target_miles': 58,
-            'long_run': '21 miles Peak Vancouver Simulation (Early steep climb + fast descent + flat finish)',
-            'midweek_key': '10 miles total: 2 x 3 miles @ 7:15/mi (3 min rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 10mi (tempo workout) | Wed: 11mi (aerobic base) | Thu: 7mi (easy) | Fri: Rest | Sat: 21mi (Peak Simulation Long Run) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 10 + 11 + 7 + 21 + 5 = 58 mi',
-            'proxy_checkpoint': 'Aerobic decoupling on 21 miles (Target < 4.5%). Peak volume achieved!'
+            'week': 27, 'phase': 5, 'dates': 'Mar 29 - Apr 04', 'target_miles': 56,
+            'long_run': '20 miles Peak Vancouver Simulation (5mi easy rolling + 1mi Camosun climb + 2mi Marine Dr descent @ 7:20-7:25 + 10mi flat Seawall @ 7:24-7:26 MP + 2mi cool)',
+            'midweek_key': '11 miles total: 2 x 3 miles @ 7:15/mi (3 min rest)',
+            'structure': 'Mon: Rest | Tue: 11mi (tempo workout) | Wed: 11mi (aerobic base) | Thu: 8mi (easy) | Fri: Rest | Sat: 20mi (Peak Simulation Long Run) | Sun: 6mi (recovery)',
+            'breakdown': '11 + 11 + 8 + 20 + 6 = 56 mi',
+            'proxy_checkpoint': 'Aerobic decoupling on 20 miles (Target < 4.5%, ≤ 3h on feet). Peak volume achieved!'
         },
         {
             'week': 28, 'phase': 5, 'dates': 'Apr 05 - Apr 11', 'target_miles': 50,
             'long_run': '15 miles steady with 4 miles @ 7:26 MP in middle',
-            'midweek_key': '9 miles total: 4 x 1 mile @ 7:00/mi (75s rest)',
-            'structure': 'Mon: 4mi (recovery) | Tue: 9mi (cruise intervals) | Wed: 10mi (aerobic) | Thu: 7mi (easy) | Fri: Rest | Sat: 15mi (Steady w/ 4mi MP) | Sun: 5mi (recovery)',
-            'breakdown': '4 + 9 + 10 + 7 + 15 + 5 = 50 mi',
+            'midweek_key': '10 miles total: 4 x 1 mile @ 7:00/mi (75s rest)',
+            'structure': 'Mon: Rest | Tue: 10mi (cruise intervals) | Wed: 11mi (aerobic) | Thu: 8mi (easy) | Fri: Rest | Sat: 15mi (Steady w/ 4mi MP) | Sun: 6mi (recovery)',
+            'breakdown': '10 + 11 + 8 + 15 + 6 = 50 mi',
             'proxy_checkpoint': 'Final high-volume stimulus before entering the 3-week taper. 🛑 CREATINE REMINDER 4: Verify 100% creatine wash-out complete. Target body weight: 168-172 lbs.'
         },
 
@@ -319,11 +319,11 @@ def get_vancouver_weekly_plan():
             'proxy_checkpoint': 'Resting HR drop and sleep quality optimization.'
         },
         {
-            'week': 31, 'phase': 6, 'dates': 'Apr 26 - May 02', 'target_miles': 18,
+            'week': 31, 'phase': 6, 'dates': 'Apr 26 - May 02', 'target_miles': 17,
             'long_run': '🌟 Sunday: BMO Vancouver Marathon 2027 (26.2 miles @ 7:26/mi ➔ 3:15:00 Goal)',
             'midweek_key': 'Race week taper shakeouts: Tue 5mi, Wed 4mi, Thu 4mi w/ strides, Sat 3mi shakeout',
-            'structure': 'Mon: Rest | Tue: 5mi (easy) | Wed: 4mi (easy) | Thu: 4mi (easy w/ strides) | Fri: Rest | Sat: 3mi (shakeout) | Sun: 2mi (warmup) [+ 26.2mi Race Day]',
-            'breakdown': '5 + 4 + 4 + 3 + 2 = 18 mi (Pre-Race Taper) + 26.2 mi Marathon',
+            'structure': 'Mon: Rest | Tue: 5mi (easy) | Wed: 4mi (easy) | Thu: 4mi (easy w/ strides) | Fri: Rest | Sat: 3mi (shakeout) | Sun: 1mi (warmup) [+ 26.2mi Race Day]',
+            'breakdown': '5 + 4 + 4 + 3 + 1 = 17 mi (Pre-Race Taper) + 26.2 mi Marathon',
             'proxy_checkpoint': 'Pacing execution: respect Camosun Hill, cruise Spanish Banks & Kitsilano, metronome Seawall, kick to 3:14:xx finish.'
         }
     ]
@@ -353,7 +353,7 @@ def get_vancouver_weekly_plan():
                 nums.append(f"{m_val}")
         w['structure'] = " | ".join(parts)
         if w['week'] == 31:
-            w['breakdown'] = " + ".join(nums) + f" = 18 mi (+ 26.2mi Race Day)"
+            w['breakdown'] = " + ".join(nums) + f" = 17 mi (+ 26.2mi Race Day)"
         else:
             w['breakdown'] = " + ".join(nums) + f" = {w['target_miles']} mi"
 
@@ -425,18 +425,28 @@ def get_vancouver_daily_details(week_num, week_dict):
                     hr_zone_str = "Warmup: Zone 2 (< 144 bpm) | 5K TT: Zone 5 (> 168 bpm)"
                     purpose_str = "Maximal aerobic capacity (VO2max) and threshold benchmark test."
                     desc_str = "1. Warm-Up: 2.0 mi progressive easy jog with 4 x 20-second strides.\n2. 5K Benchmark: 3.1 miles all-out time trial effort (target: sub-21:30, 6:50–6:55/mi average). Flat course or track required.\n3. Cool-Down: 2.9 miles very easy recovery jog."
-                elif 'Interval' in d_desc or 'cruise' in d_desc.lower() or 'T-intervals' in d_desc or 'intervals' in d_desc.lower() or '2x' in d_desc.lower() or '3x' in d_desc.lower():
+                elif 'Interval' in d_desc or 'cruise' in d_desc.lower() or 'T-intervals' in d_desc or 'intervals' in d_desc.lower() or '2x' in d_desc.lower() or '3x' in d_desc.lower() or 'sharp' in d_desc.lower() or '400s' in d_desc.lower():
                     raw_midweek = week_dict.get('midweek_key', d_desc)
                     quality_spec = raw_midweek.split(':', 1)[1].strip() if ':' in raw_midweek else raw_midweek
-                    pace_str = "Warmup/Cool: 8:40 – 9:10 / mi | Threshold Reps: 7:00 – 7:10 / mi | Recovery Jogs: 9:45 – 10:15 / mi"
-                    hr_zone_str = "Warmup: Zone 2 (136–144 bpm) | Threshold: Zone 4 (158 – 164 bpm) | Recovery: < 140 bpm"
-                    purpose_str = "Lactate threshold velocity expansion and clearance rate."
-                    desc_str = (
-                        f"1. Warm-Up: 1.5 – 2.0 mi progressive easy jog down to the flat path (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n"
-                        f"2. Quality Work: {quality_spec} at strict lactate threshold effort (HR 158–164 bpm). Maintain relaxed shoulders, snappy 180+ spm cadence.\n"
-                        f"3. Recovery Jogs: Light rhythmic jog (~9:45–10:15/mi) between reps per the prescription above—keep legs turning over smoothly so HR drops under 140 bpm without stiffening up.\n"
-                        f"4. Cool-Down: 1.0 – 1.5 mi easy flush (9:00–9:30/mi on the flat path, then surrender pace on the final climb home to keep HR < 142 bpm)."
-                    )
+                    if '400s' in d_desc.lower():
+                        pace_str = "Warmup/Cool: 8:45 – 9:15 / mi | 400m Reps: 6:50 / mi | Recovery: 200m easy jog"
+                        hr_zone_str = "Warmup: Zone 2 (< 142 bpm) | 400s: Crisp Taper Sharpness (< 162 bpm)"
+                        purpose_str = "Taper neuromuscular sharpening without metabolic fatigue."
+                        desc_str = (
+                            f"1. Warm-Up: 2.0 mi easy jog (9:00/mi, HR < 138 bpm) + 5 min dynamic mobility.\n"
+                            f"2. Quality Work: {quality_spec} — smooth, springy turnover with full 200m jog recovery (HR < 135 bpm).\n"
+                            f"3. Cool-Down: 1.5–2.0 mi easy flush jog home (HR < 138 bpm)."
+                        )
+                    else:
+                        pace_str = "Warmup/Cool: 8:40 – 9:10 / mi | Threshold Reps: 7:00 – 7:10 / mi | Recovery Jogs: 9:45 – 10:15 / mi"
+                        hr_zone_str = "Warmup: Zone 2 (132–142 bpm) | Threshold: Zone 4 (158 – 164 bpm) | Recovery: < 140 bpm"
+                        purpose_str = "Lactate threshold velocity expansion and clearance rate."
+                        desc_str = (
+                            f"1. Warm-Up: 1.5 – 2.0 mi progressive easy jog down to the flat path (9:15 down to 8:40/mi, HR < 142 bpm) + 5 min dynamic mobility.\n"
+                            f"2. Quality Work: {quality_spec} at strict lactate threshold effort (HR 158–164 bpm). Maintain relaxed shoulders, snappy 180+ spm cadence.\n"
+                            f"3. Recovery Jogs: Light rhythmic jog (~9:45–10:15/mi) between reps per the prescription above—keep legs turning over smoothly so HR drops under 140 bpm without stiffening up.\n"
+                            f"4. Cool-Down: 1.0 – 1.5 mi easy flush (9:00–9:30/mi on the flat path, then surrender pace on the final climb home to keep HR < 142 bpm)."
+                        )
                 elif 'tempo' in d_desc.lower():
                     raw_midweek = week_dict.get('midweek_key', d_desc)
                     quality_spec = raw_midweek.split(':', 1)[1].strip() if ':' in raw_midweek else raw_midweek
@@ -467,28 +477,29 @@ def get_vancouver_daily_details(week_num, week_dict):
 
             elif d_abbr == 'Wed':
                 pace_str = "8:30 – 8:55 / mi continuous"
-                hr_zone_str = "Zone 2 Aerobic Base (136 – 145 bpm strict ceiling)"
+                hr_zone_str = "Zone 2 Aerobic Base (132 – 142 bpm ceiling)"
                 purpose_str = "Mitochondrial density, capillary bed expansion, and fatigue resistance."
+                fuel_note = " 🥣 FUELING: Light fed (30–40g carbs 45 min pre-run) for weekday runs ≥ 9 miles." if miles >= 9 else ""
                 desc_str = (
-                    f"1. First 2 Miles: Settle into continuous Zone 2 at 8:45–8:55/mi (HR 136–140 bpm).\n"
-                    f"2. Main Miles: Cruise at 8:30–8:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 145 bpm.\n"
-                    f"3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: {d_desc}."
+                    f"1. First 2 Miles: Settle into continuous Zone 2 at 8:45–8:55/mi (HR 132–138 bpm).\n"
+                    f"2. Main Miles: Cruise at 8:30–8:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 142 bpm.\n"
+                    f"3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: {d_desc}.{fuel_note}"
                 )
 
             elif d_abbr == 'Thu':
                 pace_str = "9:00 – 9:30 / mi continuous"
-                hr_zone_str = "Zone 1 / Low Zone 2 (< 138 bpm ceiling)"
+                hr_zone_str = "Zone 1 / Low Zone 2 (< 135 bpm ceiling)"
                 purpose_str = "Metabolic byproduct flushing and active recovery."
                 desc_str = f"Gentle recovery jog: {d_desc}. Keep stride light, cadence relaxed, and effort conversational."
 
             elif d_abbr == 'Fri':
                 pace_str = "9:00 – 9:30 / mi continuous"
-                hr_zone_str = "Zone 1 / Low Zone 2 (< 138 bpm ceiling, avg ~130 bpm)"
+                hr_zone_str = "Zone 1 (< 135 bpm ceiling, avg ~128–130 bpm)"
                 purpose_str = "Capillary flushing and neuromuscular priming for Saturday's anchor."
                 desc_str = (
                     f"1. Route: Choose flat terrain (avoid heavy hill climbs).\n"
                     f"2. Effort: Relaxed conversational recovery run: {d_desc}. Keep stride light and cadence snappy (175–180 spm).\n"
-                    f"3. Heart Rate: Strictly under 138 bpm. ZERO lifting today — preserve 100% of leg glycogen for Saturday."
+                    f"3. Heart Rate: Strictly under 135 bpm. ZERO lifting today — preserve 100% of leg glycogen for Saturday."
                 )
 
             elif d_abbr == 'Sat':
@@ -498,41 +509,68 @@ def get_vancouver_daily_details(week_num, week_dict):
                     purpose_str = "Pre-race nervous system activation."
                     desc_str = "3 miles very light shakeout with 4 x 20-second strides in Vancouver. Rest and carbo-load."
                 elif 'Dress Rehearsal' in d_desc or 'MP' in d_desc:
+                    lr_spec = week_dict.get('long_run', d_desc)
                     pace_str = "Easy: 8:40 – 8:55 / mi | MP Blocks: 7:26 / mi"
-                    hr_zone_str = "Zone 2 (138–146 bpm) / MP Zone 3 (151–155 bpm)"
+                    hr_zone_str = "Zone 2 (134–144 bpm) / MP Zone 3 (151–155 bpm)"
                     purpose_str = "Marathon pace economy and in-race fueling dress rehearsal."
                     desc_str = (
-                        f"1. Warm-in Miles: Settle into relaxed Zone 2 at 8:40–8:55/mi.\n"
-                        f"2. Marathon Pace Blocks: Lock into goal Vancouver MP (7:26/mi) with metronome cadence (180+ spm, HR 151–155 bpm).\n"
-                        f"3. Fueling & Gear: Practice taking energy gel every 35–40 minutes with water. Wear complete race kit and race shoes."
+                        f"1. Structure: {lr_spec}.\n"
+                        f"2. Warm-in Miles: Settle into relaxed Zone 2 at 8:40–8:55/mi (HR 134–144 bpm).\n"
+                        f"3. Marathon Pace Block: Lock into goal Vancouver MP (7:26/mi) with metronome cadence (180+ spm, HR 151–155 bpm).\n"
+                        f"4. Fueling & Gear: Full race breakfast 60–90 min before; 1 gel every 35–40 min with water + sodium. Wear race kit and race shoes."
                     )
                 elif 'Simulation' in d_desc:
-                    pace_str = "Easy Cruise: 8:30 – 8:50 / mi | Climbs: 8:15 / mi effort | Flats: 7:45 / mi"
-                    hr_zone_str = "Zone 2–3 (140 – 152 bpm)"
-                    purpose_str = "Vancouver course terrain simulation (Camosun climb + Marine Drive descent + Seawall flat)."
+                    lr_spec = week_dict.get('long_run', d_desc)
+                    pace_str = "Easy: 8:40 – 8:55 / mi | Descent: 7:20 – 7:25 / mi | Seawall MP: 7:24 – 7:26 / mi"
+                    hr_zone_str = "Zone 2 (134–144 bpm) | Climb < 158 bpm | Seawall MP Zone 3 (151–155 bpm)"
+                    purpose_str = "Peak Vancouver course simulation (Camosun climb + NW Marine Dr descent + flat Seawall MP block)."
                     desc_str = (
-                        f"1. Simulated Climbing: Run rolling terrain; on steep climbs, maintain consistent effort (HR < 156 bpm) rather than forcing pace.\n"
-                        f"2. Simulated Descending: On downhills, lean slightly forward from ankles with high cadence (>180 spm) to spare quads.\n"
-                        f"3. Fueling: 1 gel every 40 minutes with water."
+                        f"1. Structure: {lr_spec} (cap total time ≤ 3h00m).\n"
+                        f"2. Camosun Climb Sim: 1 mi steep climb by effort (HR < 158 bpm, ~8:10/mi) without redlining.\n"
+                        f"3. Marine Dr Descent Sim: 2 mi controlled downhill at 7:20–7:25/mi — lean from ankles, cadence >180 spm to spare quads.\n"
+                        f"4. Seawall Flat MP Sim: 10 mi continuous flat at 7:24–7:26/mi (HR 151–155 bpm), followed by 2 mi easy cool-down.\n"
+                        f"5. Fueling: Race breakfast 90 min pre-run; 1 gel every 35–40 min with water + electrolytes."
+                    )
+                elif 'Fast-Finish' in d_desc or 'Progressive' in d_desc:
+                    lr_spec = week_dict.get('long_run', d_desc)
+                    pace_str = "Easy Base: 8:40 – 9:00 / mi | Fast Finish: 7:20 / mi"
+                    hr_zone_str = "Zone 2 (134–144 bpm) | Fast Finish: Zone 3 (152–158 bpm)"
+                    purpose_str = "Late-run fatigue resistance and marathon-pace recruitment on tired legs."
+                    desc_str = (
+                        f"1. Structure: {lr_spec}.\n"
+                        f"2. Main Miles: Cruise comfortably in Zone 2 (8:40–9:00/mi, HR 134–144 bpm) to conserve glycogen.\n"
+                        f"3. Fast-Finish Block: Smoothly shift down to 7:20/mi on flat terrain for the prescribed closing miles (HR 152–158 bpm, cadence 180+ spm).\n"
+                        f"4. Fueling: Pre-run carbs 45–60 min before; 1 gel every 40 min with water."
+                    )
+                elif 'Alternating' in d_desc:
+                    lr_spec = week_dict.get('long_run', d_desc)
+                    pace_str = "Float Miles: 8:15 / mi | On Miles: 7:20 / mi | Easy Warm/Cool: 8:45 – 9:05 / mi"
+                    hr_zone_str = "On Miles: Zone 3 (152–156 bpm) | Float Miles: Zone 2 (142–146 bpm)"
+                    purpose_str = "Lactate shuttling and clearance under alternating marathon-pace surges."
+                    desc_str = (
+                        f"1. Structure: {lr_spec}.\n"
+                        f"2. Warm-In: 4 mi easy aerobic (8:45–9:05/mi, HR < 142 bpm).\n"
+                        f"3. Alternating Block: 4 x [1 mi @ 7:20/mi MP surge / 1 mi @ 8:15/mi steady float] — keep floats honest so lactate clears actively.\n"
+                        f"4. Cool-Down & Fueling: 5 mi relaxed easy aerobic finish; 1 gel every 35–40 min with water."
                     )
                 else:
                     pace_str = "8:40 – 9:15 / mi continuous"
-                    hr_zone_str = "Zone 2 (138 – 146 bpm strict ceiling)"
+                    hr_zone_str = "Zone 2 (134 – 144 bpm ceiling)"
                     purpose_str = "Long aerobic endurance and fat oxidation."
                     fueling_note = " 🥣 FUELING: Pre-run carbs 45-60 min before (toast/banana + espresso); 1 gel every 40-45 mins with water to train gut." if week_num >= 7 else " ☕ FUELING: Fasted on espresso/water is optimal for aerobic base adaptation (under 90 mins)."
                     desc_str = (
-                        f"1. Miles 0.0 – 2.0: Warm-in cruise at 9:00–9:15/mi (Low Zone 2: 136–140 bpm).\n"
-                        f"2. Main Miles: Settle into 8:40–8:55/mi (Zone 2: 140–146 bpm). Cap HR strictly at 146 bpm on hills.\n"
+                        f"1. Miles 0.0 – 2.0: Warm-in cruise at 9:00–9:15/mi (Low Zone 2: 132–138 bpm).\n"
+                        f"2. Main Miles: Settle into 8:40–8:55/mi (Zone 2: 134–144 bpm). Cap HR strictly at 144 bpm on hills.\n"
                         f"3. Final Miles: Maintain relaxed shoulders and upright posture through completion. {d_desc}.{fueling_note}"
                     )
 
             elif d_abbr == 'Sun':
                 if week_num == 31:
-                    miles = 28.2 # 2mi warmup + 26.2mi race
+                    miles = 27.2 # 1mi warmup + 26.2mi race
                     workout_name = "🌟 BMO Vancouver Marathon 2027"
                     pace_str = "7:26 / mi (3:15:00 Goal)"
                     hr_zone_str = "Zone 3 Aerobic Threshold (151 – 156 bpm)"
-                    desc_str = ('Race Morning: Wake up 3.5h before start. Light 2mi warmup shakeout at Queen Elizabeth Park (elevation 152m).\n'
+                    desc_str = ('Race Morning: Wake up 3.5h before start. Light 0.5–1.0 mi very easy warm-up jog + dynamic drills + 2–3 short strides 20 min before the gun at Queen Elizabeth Park (elevation 152m).\n'
                                 'Km 0–8 (Miles 1–5): Gentle descent out of QE Park into Dunbar. Settle into disciplined 7:28–7:30/mi rhythm.\n'
                                 'Km 9–10 (Mile 6): Camosun Street Hill climb (~177 ft vertical rise). SURRENDER PACE, HOLD EFFORT! Run by HR (< 158 bpm, ~8:10/mi). Your Seattle training makes this routine.\n'
                                 'Km 10–16 (Miles 6.5–10): Pacific Spirit Park & UBC campus. Regroup into 7:24–7:26/mi cruise.\n'
@@ -542,11 +580,20 @@ def get_vancouver_daily_details(week_num, week_dict):
                                 'Km 32–40 (Miles 20–25): Stanley Park Seawall flat loop. 9 km of flat ocean-side running. Hold your 7:24/mi line; mental grit wins the race here.\n'
                                 'Km 40–42.2 (Miles 25–26.2): Exit seawall onto West Pender Street rise. Empty the tank at 7:15/mi into the downtown Vancouver finish line for 3:14:xx!')
                     purpose_str = "Race day execution: The culmination of 31 weeks of disciplined training!"
+                elif '10k' in d_desc.lower():
+                    pace_str = "Warm/Cool: 9:00 / mi | 10K Race: 6:50 – 6:55 / mi (Sub-43:00 Goal)"
+                    hr_zone_str = "Zone 4–5 Threshold / VO2max (165 – 172 bpm)"
+                    purpose_str = "Benchmark 2: Validate VDOT 49.0+ threshold speed with a sub-43:00 10K."
+                    desc_str = (
+                        "1. Warm-Up: 2.5 mi progressive easy jog + 4 x 20s strides.\n"
+                        "2. 10K Race Execution: 6.2 mi all-out controlled race effort targeting 6:50–6:55/mi (< 43:00 finish). Even splits through 5K, push km 7–10.\n"
+                        "3. Cool-Down: 2.3 mi very easy flush jog (no extra junk miles on race-fatigued legs)."
+                    )
                 elif 'Half Marathon' in d_desc:
                     pace_str = "Goal Half Marathon Pace: 7:05 – 7:08 / mi"
                     hr_zone_str = "Zone 4 Threshold (160 – 166 bpm)"
                     purpose_str = "Benchmark 3: Validate 3:15 marathon fitness with a sub-1:33:30 half marathon."
-                    desc_str = "Half Marathon Tune-Up Race. 2mi warm-up, 13.1mi race execution (< 1:33:30), 2.9mi cool-down. Confirms VDOT 50.5."
+                    desc_str = "Half Marathon Tune-Up Race: 2.0 mi easy warm-up + 4 strides, 13.1 mi race execution (< 1:33:30), 1.4 mi light cool-down. Confirms VDOT 50.5."
                 else:
                     pace_str = "9:15 – 9:45 / mi continuous"
                     hr_zone_str = "Zone 1 (< 135 bpm ceiling, avg ~128–130 bpm)"
