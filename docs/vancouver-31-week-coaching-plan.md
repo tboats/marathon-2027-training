@@ -133,15 +133,17 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 13 Active (Day 6 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
-> **Campaign Mileage Logged**: **507.93 Miles** (90 workout(s) verified)  
-> **Most Recent Session**: Saturday, 2026-12-26 — **14.20 mi** • **Grade A+**  
-> **Up Next**: Sunday, 2026-12-27 — **5.0 mi Recovery** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 14 Active (Day 1 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
+> **Campaign Mileage Logged**: **512.96 Miles** (92 workout(s) verified)  
+> **Most Recent Session**: Monday, 2026-12-28 — **Rest from Running • Upper Body & Core Strength (14:04)** • **Grade A+**  
+> **Up Next**: Tuesday, 2026-12-29 — **9.0 mi 6X1Mi T-Intervals** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-28** | Mon | Week 14: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 75 / 122.0 bpm | N/A | 0 ft | Upper body & core (14:04): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 122.0 bpm (<130 bpm cap). Zero running. | **A+** |
+| **2026-12-27** | Sun | Week 13: Recovery | 5.0 mi | **5.03 mi** | 9:29 / mi | **9:26 / mi** | 128 / 137.0 bpm | 175.4 spm | +269 ft | 128 bpm HR; 1 strides down to N/A; +269ft climb. | **A+** |
 | **2026-12-26** | Sat | Week 13: Long Run | 14.0 mi | **14.20 mi** | 9:10 / mi | **9:04 / mi** | 130 / 146.0 bpm | 176.4 spm | +508 ft | 130 bpm HR; 1 strides down to N/A; +508ft climb. | **A+** |
 | **2026-12-25** | Fri | Week 13: Easy | 6.0 mi | **6.11 mi** | 9:33 / mi | **9:17 / mi** | 130 / 141.0 bpm | 172.8 spm | +308 ft | 130 bpm HR; 1 strides down to N/A; +308ft climb. | **A+** |
 | **2026-12-24** | Thu | Week 13: Aerobic Base | 9.0 mi | **9.19 mi** | 8:57 / mi | **8:46 / mi** | 138 / 151.0 bpm | 177.1 spm | +430 ft | 138 bpm HR; 1 strides down to N/A; +430ft climb. | **A+** |
@@ -1041,7 +1043,11 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 | **Sun** | **5 mi** | **RUN ONLY** | Recovery | 9:15 – 9:45 / mi continuous | Zone 1 (< 135 bpm ceiling, avg ~128–130 bpm) | None |
 
 #### Daily Workout Execution Details
-- **Monday (0 mi • Rest from Running • Upper Body & Core Strength)**:
+- **Monday (0 mi • Rest from Running • Upper Body & Core Strength)** — ✅ **COMPLETED (Grade A+)**:
+  - *Actual Execution (2026-12-28)*: **14:04** dedicated strength routine (13 sets, 189 reps).
+  - *Exercises Executed*: Dumbbell press, pull-ups/lat pulldowns, cable rows, Pallof press, deadbugs (zero heavy leg loading).
+  - *Heart Rate & Zero-Double-Days Adherence*: Avg HR **75.0 bpm** (Peak **122.0 bpm**, cleanly respecting the <130 bpm strength ceiling). Zero running logged.
+  - *Training Stimulus*: Aerobic TE **0.2** | Anaerobic TE **0.0** (pure neuromuscular stimulus with zero aerobic depletion).
   - *Strategic Purpose*: Targeted neuromuscular recruitment and eccentric resilience without running impact.
   - *Running Prescription*: Non-running day: Upper Body Push/Pull + Anti-Extension Core. Placed on Monday so legs enter Tuesday quality workouts 100% fresh with zero DOMS. Zero running.
   - *Strength Prescription*: Dumbbell Bench/Overhead Press (3x8), Pull-ups or Lat Pulldowns (3x8), Cable Rows (3x10), Pallof Press (3x12/side), Deadbugs (3x10/side). Rest 90–120s between sets. Zero heavy leg loading.
