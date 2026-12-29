@@ -133,15 +133,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 14 Active (Day 1 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
-> **Campaign Mileage Logged**: **512.96 Miles** (92 workout(s) verified)  
-> **Most Recent Session**: Monday, 2026-12-28 — **Rest from Running • Upper Body & Core Strength (14:04)** • **Grade A+**  
-> **Up Next**: Tuesday, 2026-12-29 — **9.0 mi 6X1Mi T-Intervals** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 14 Active (Day 2 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
+> **Campaign Mileage Logged**: **522.15 Miles** (93 workout(s) verified)  
+> **Most Recent Session**: Tuesday, 2026-12-29 — **9.19 mi** • **Grade A+**  
+> **Up Next**: Wednesday, 2026-12-30 — **10.0 mi Aerobic** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-29** | Tue | Week 14: 6X1Mi T-Intervals | 9.0 mi | **9.19 mi** | 8:18 / mi | **8:09 / mi** | 150 / 168.0 bpm | 182.7 spm | +315 ft | 150 bpm HR; 6 strides down to N/A; +315ft climb. | **A+** |
 | **2026-12-28** | Mon | Week 14: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 75 / 122.0 bpm | N/A | 0 ft | Upper body & core (14:04): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 122.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-27** | Sun | Week 13: Recovery | 5.0 mi | **5.03 mi** | 9:29 / mi | **9:26 / mi** | 128 / 137.0 bpm | 175.4 spm | +269 ft | 128 bpm HR; 1 strides down to N/A; +269ft climb. | **A+** |
 | **2026-12-26** | Sat | Week 13: Long Run | 14.0 mi | **14.20 mi** | 9:10 / mi | **9:04 / mi** | 130 / 146.0 bpm | 176.4 spm | +508 ft | 130 bpm HR; 1 strides down to N/A; +508ft climb. | **A+** |
