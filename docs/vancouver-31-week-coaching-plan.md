@@ -133,15 +133,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 14 Active (Day 3 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
-> **Campaign Mileage Logged**: **532.72 Miles** (94 workout(s) verified)  
-> **Most Recent Session**: Wednesday, 2026-12-30 — **10.57 mi** • **Grade A+**  
-> **Up Next**: Thursday, 2026-12-31 — **0 mi Rest from Running • 🧘 Core & Pelvic Hip Stability** (🧘 Core & Pelvic Hip Stability (No Running))
+> **Current Campaign Status**: **Week 14 Active (Day 4 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
+> **Campaign Mileage Logged**: **532.72 Miles** (95 workout(s) verified)  
+> **Most Recent Session**: Thursday, 2026-12-31 — **Rest from Running • 🧘 Core & Pelvic Hip Stability (14:05)** • **Grade A+**  
+> **Up Next**: Friday, 2027-01-01 — **6.0 mi Easy Pre-Long Run Shakeout** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2026-12-31** | Thu | Week 14: Rest from Running • 🧘 Core & Pelvic Hip Stability | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 83 / 121.0 bpm | N/A | 0 ft | Core & pelvic hip stability (14:05): Copenhagen planks, side planks, single-leg RDLs, glute bridges. Max HR 121.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-30** | Wed | Week 14: Aerobic | 10.0 mi | **10.57 mi** | 9:05 / mi | **8:53 / mi** | 137 / 150.0 bpm | 177.4 spm | +528 ft | 137 bpm HR; 1 strides down to N/A; +528ft climb. | **A+** |
 | **2026-12-29** | Tue | Week 14: 6X1Mi T-Intervals | 9.0 mi | **9.19 mi** | 8:18 / mi | **8:09 / mi** | 150 / 168.0 bpm | 182.7 spm | +315 ft | 150 bpm HR; 6 strides down to N/A; +315ft climb. | **A+** |
 | **2026-12-28** | Mon | Week 14: Rest from Running • Upper Body & Core Strength | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 75 / 122.0 bpm | N/A | 0 ft | Upper body & core (14:04): Dumbbell press, pull-ups, rows, Pallof press, deadbugs. Max HR 122.0 bpm (<130 bpm cap). Zero running. | **A+** |
@@ -1059,7 +1060,11 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 - **Wednesday (10.0 mi • Aerobic)**:
   - *Strategic Purpose*: Mitochondrial density, capillary bed expansion, and fatigue resistance.
   - *Running Prescription*: 1. First 2 Miles: Settle into continuous Zone 2 at 8:45–8:55/mi (HR 132–138 bpm). 2. Main Miles: Cruise at 8:30–8:45/mi on flats and downhills. On rolling Seattle climbs, surrender pace and cap HR strictly at 142 bpm. 3. Final 0.5 Mile: Ease into a relaxed cool-down flush at 9:00/mi. Midweek endurance anchor: 10mi (aerobic). 🥣 FUELING: Light fed (30–40g carbs 45 min pre-run) for weekday runs ≥ 9 miles.
-- **Thursday (0 mi • Rest from Running • 🧘 Core & Pelvic Hip Stability)**:
+- **Thursday (0 mi • Rest from Running • 🧘 Core & Pelvic Hip Stability)** — ✅ **COMPLETED (Grade A+)**:
+  - *Actual Execution (2026-12-31)*: **14:05** dedicated strength routine (13 sets, 118 reps).
+  - *Exercises Executed*: Copenhagen adductor planks, side planks, single-leg RDLs, banded glute bridges.
+  - *Heart Rate & Zero-Double-Days Adherence*: Avg HR **83.0 bpm** (Peak **121.0 bpm**, cleanly respecting the <130 bpm strength ceiling). Zero running logged.
+  - *Training Stimulus*: Aerobic TE **0.4** | Anaerobic TE **0.1** (pure neuromuscular stimulus with zero aerobic depletion).
   - *Strategic Purpose*: Upper body muscular endurance and core stability without leg fatigue.
   - *Running Prescription*: Non-running day: Hip stability, glute activation, and rotational core. Stabilizes pelvis and protects IT bands with zero heavy leg soreness ahead of Saturday long run.
   - *Strength Prescription*: Copenhagen Adductor Planks (3x20s/side), Side Planks with Leg Lift (3x30s), Single-Leg RDLs (light dumbbell, 3x8/leg), Banded Glute Bridges (3x12). Zero heavy eccentric leg loading.
