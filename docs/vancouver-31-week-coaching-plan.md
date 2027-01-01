@@ -133,15 +133,16 @@ You are acting as Tom's personal high-performance marathon coach and daily accou
 <!-- BEGIN_ACTIVE_WORKOUT_LOG -->
 ## 4. Active Campaign Execution & Live Workout Log
 
-> **Current Campaign Status**: **Week 14 Active (Day 4 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
-> **Campaign Mileage Logged**: **532.72 Miles** (95 workout(s) verified)  
-> **Most Recent Session**: Thursday, 2026-12-31 — **Rest from Running • 🧘 Core & Pelvic Hip Stability (14:05)** • **Grade A+**  
-> **Up Next**: Friday, 2027-01-01 — **6.0 mi Easy Pre-Long Run Shakeout** (RUN ONLY — ZERO LIFTING)
+> **Current Campaign Status**: **Week 14 Active (Day 5 of 7 Complete)** • Phase 3: Lactate Threshold & Cruise Intervals  
+> **Campaign Mileage Logged**: **539.00 Miles** (96 workout(s) verified)  
+> **Most Recent Session**: Friday, 2027-01-01 — **6.28 mi** • **Grade A+**  
+> **Up Next**: Saturday, 2027-01-02 — **16.0 mi Long Run** (RUN ONLY — ZERO LIFTING)
 
 ### Completed Workouts Ledger
 
 | Date | Day | Scheduled Session | Prescribed | Actual Dist | Raw Pace | GAP Pace | Avg / Max HR | Cadence | Elev Gain | Key Telemetry & Coach Notes | Grade |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
+| **2027-01-01** | Fri | Week 14: Easy Pre-Long Run Shakeout | 6.0 mi | **6.28 mi** | 9:34 / mi | **9:19 / mi** | 127 / 143.0 bpm | 174.6 spm | +302 ft | 127 bpm HR; 1 strides down to N/A; +302ft climb. | **A+** |
 | **2026-12-31** | Thu | Week 14: Rest from Running • 🧘 Core & Pelvic Hip Stability | 0.0 mi | **0.0 mi (Strength)** | Gym | **Gym** | 83 / 121.0 bpm | N/A | 0 ft | Core & pelvic hip stability (14:05): Copenhagen planks, side planks, single-leg RDLs, glute bridges. Max HR 121.0 bpm (<130 bpm cap). Zero running. | **A+** |
 | **2026-12-30** | Wed | Week 14: Aerobic | 10.0 mi | **10.57 mi** | 9:05 / mi | **8:53 / mi** | 137 / 150.0 bpm | 177.4 spm | +528 ft | 137 bpm HR; 1 strides down to N/A; +528ft climb. | **A+** |
 | **2026-12-29** | Tue | Week 14: 6X1Mi T-Intervals | 9.0 mi | **9.19 mi** | 8:18 / mi | **8:09 / mi** | 150 / 168.0 bpm | 182.7 spm | +315 ft | 150 bpm HR; 6 strides down to N/A; +315ft climb. | **A+** |
